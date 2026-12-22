@@ -1,0 +1,17 @@
+/dev/root       145G   61G   85G  42% /
+ground -> https://download2391.mediafire.com/xr4pwfgx3z0gNPlEbEHSbnSXoSfAXXvtIfPDOASozxADT9b3WdIquo5
+-rw-r--r-- 1 runner runner 694118838 Dec 22 16:17 ground.zip
+ground.zip: Zip archive data, at least v2.0 to extract, compression method=store
+Archive:  ground.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2022-03-25 13:59   ground_explosion/
+    83624  2022-04-13 08:48   ground_explosion/ground_explosion.ember
+  3569017  2022-03-25 13:44   ground_explosion/ground_explosion.mp4
+        0  2022-04-13 08:45   ground_explosion/ground_explosion_VDB/
+   180302  2022-04-13 08:46   ground_explosion/ground_explosion_VDB/ground_explosion_0000.vdb
+1338918994                     206 files
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'openvdb'
+EXIT 1
