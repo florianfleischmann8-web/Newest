@@ -1,0 +1,337 @@
+ 2887 10634 68400 i.txt
+02_03	run/jog
+Subject #6 (dribble, shoot basketball)
+06_14	basketball - crossover dribble, shoot
+06_15	basketball - dribble, shoot
+Subject #9 (run)
+09_01	run
+09_02	run
+09_03	run
+09_04	run
+09_05	run
+09_06	run
+09_07	run
+09_08	run
+09_09	run
+09_10	run
+09_11	run
+15_04	wash windows, paint; hand signals; dance - Egyptian walk, the Dive, the Twist, the Cabbage Patch; boxing
+15_05	wash windows, paint; hand signals; dance - Egyptian walk, the Dive, the Twist, the Cabbage Patch; boxing
+15_12	wash windows; basketball - dribble, lay-up shot, pass; throw ball; dance - Egyptian walk, the Dive, the 
+Subject #16 (run, jump, walk)
+16_08	run/jog, sudden stop
+16_35	run/jog
+16_36	run/jog
+16_37	run/jog, veer left
+16_38	run/jog, veer left
+16_39	run/jog, veer right
+16_40	run/jog, veer right
+16_41	run/jog, 90-degree left turn
+16_42	run/jog, 90-degree left turn
+16_43	run/jog, 90-degree right turn
+16_44	run/jog, 90-degree right turn
+16_45	run/jog
+16_46	run/jog
+16_48	run, veer left
+16_49	run, veer right
+16_50	run, veer right
+16_51	run, 90-degree left turn
+16_52	run, 90-degree left turn
+16_53	run, 90-degree right turn
+16_54	run, 90-degree right turn
+16_55	run
+16_56	run/jog
+16_57	run/jog, sudden stop
+18_13	run, scramble for last seat (2 subjects - subject A)
+18_14	run, scramble for last seat (2 subjects - subject A)
+19_13	run, scramble for last seat (2 subjects - subject B)
+19_14	run, scramble for last seat (2 subjects - subject B)
+20_06	soldiers march (2 subjects - subject A)
+20_07	soldiers march (2 subjects - subject A)
+21_06	soldiers march (2 subjects - subject B)
+21_07	soldiers march (2 subjects - subject B)
+22_03	A sits, holds face in hands; B kneels, comforts A (2 subjects - subject A)
+22_22	walk; B catches keys thrown by A (2 subjects - subject A)
+22_23	walk; A catches keys thrown by B (2 subjects - subject A)
+22_24	walk; B catches wallet thrown by A (2 subjects - subject A)
+22_25	walk; A catches wallet thrown by B (2 subjects - subject A)
+23_03	A sits, holds face in hands; B kneels, comforts A (2 subjects - subject B)
+23_22	walk; B catches keys thrown by A (2 subjects - subject B)
+23_23	walk; A catches keys thrown by B (2 subjects - subject B)
+23_24	walk; B catches wallet thrown by A (2 subjects - subject B)
+23_25	walk; A catches wallet thrown by B (2 subjects - subject B)
+Subject #33 (throw and catch football (2 subjects - subject A))
+33_01	football - throw, catch (2 subjects - subject A)
+33_02	football - throw, catch, jump around (2 subjects - subject A)
+Subject #34 (throw and catch football (2 subjects - subject B))
+34_01	football - throw, catch (2 subjects - subject B)
+34_02	football - throw, catch, jump around (2 subjects - subject B)
+Subject #35 (walk, run)
+35_17	run/jog
+35_18	run/jog
+35_19	run/jog
+35_20	run/jog
+35_21	run/jog
+35_22	run/jog
+35_23	run/jog
+35_24	run/jog
+35_25	run/jog
+35_26	run/jog
+Subject #38 (walk, run)
+38_03	run around in a circle
+49_04	run, leap
+49_05	run, leap
+54_08	roadrunner (human subject)
+55_15	roadrunner (human subject)
+56_03	vignettes - fists up, wipe window, yawn, stretch, angrily grab, smash against wall, lift open window, th
+56_04	vignettes - fists up, wipe window, grab, lift open window, throw punches, yawn, stretch, walk, jump
+56_05	vignettes - walk, drink water, run/jog, jump, wipe window, lift open window, throw punches, yawn, stretc
+56_06	vignettes - throw punches, grab, skip, yawn, stretch, leap, lift open window, walk, jump/bound
+56_07	vignettes - yawn, stretch, walk, run/jog, angrily grab, jump, skip, halt
+56_08	vignettes - lift open window, smash against wall, hop, walk, run/jog, yawn, stretch
+75_01	run jump
+75_02	run jump
+75_03	run jump
+75_04	wide leg run
+75_05	cross leg run
+77_09	duck to avoid flying object
+77_10	careful run
+77_11	careful run
+77_12	careful run in circle
+77_13	careful run in figure eight
+77_19	limping, hurt right leg
+77_20	limping, hurt right leg
+77_22	limping, hurt right leg
+77_23	limping, hurt right leg
+77_24	limping, hurt right leg
+77_33	creeping with limp
+78_06	RunningStraight       CleanedGRS
+78_07	RunningWideRight       CleanedGRS
+78_08	RunningWideLeft      CleanedGRS
+78_09	RunningTigherLeft      CleanedGRS
+78_10	RunningTighterRight      CleanedGRS
+78_12	RunningNoBall     CleanedGRS
+78_22	FakeShotBreakRight     CleanedGRs
+78_23	FakeShotBreakLeft            CleanedGRS
+79_86	shooting bow and arrow
+79_96	shooting a gun
+80_03	shooting a gun
+85_15	90TwistsFall
+86_02	walk, squats, run, stretch, jumps, punches, and drinking
+86_03	walking, running, jumping, kicking, and stretching
+86_06	walking, running, kicking, punching, knee kicking, and stretching
+86_10	walk around, sit, stand up, and running
+86_14	bouncing basketball, shooting basketball, dribble basketball, two handed dribble
+88_04	stretches, cartwheels, flips, spin kicks, spins, and fall
+88_08	crouch and flip backward on hands
+90_12	bck flp twst fall
+90_13	bck flp twst fall
+90_16	fall on face
+90_18	RugPullFall
+91_09	DrunkWalk
+91_16	Limp
+102_05	RunningStraight
+102_06	RunningWideRight
+102_07	RunningWideLeft
+102_08	RunningTighterRight
+102_10	RunningNoBall
+102_20	FakeShotBreakRight
+102_21	FakeShotBreakLeft
+104_02	neutral Male walk, exact footfalls
+104_03	Frankenstein male walk, exact footfalls
+104_37	RunThrough
+104_48	RunThrough
+104_53	StartRun
+104_54	StartRun
+104_55	StartRun
+104_56	RunStop
+104_57	RunStop
+105_09	DrunkWalk
+105_16	Limp
+111_03	Crawling
+111_23	Run
+111_24	Run
+111_33	Throwing
+113_07	Run
+113_24	Throw
+120_08	Mickey sneaky walk
+120_09	Mickey sneaking walk
+120_10	Mickey sneaking walk
+120_11	Mickey sneaking walk
+120_12	Mickey sneaking walk
+120_13	Mickey sneaking walk
+120_14	Mickey sneaking walk
+124_03	Basketball Shoot
+124_04	Basketball Free Throw
+124_05	Basketball Jump Shot
+Subject #127 (Action Adventure Obstacles, running, jumping, ducking, rolling)
+127_03	Run
+127_04	Walk to Run
+127_05	Run to Quick Stop
+127_06	Run
+127_07	Run
+127_08	Run
+127_09	Run Right
+127_10	Run Right
+127_11	Run Left
+127_12	Run Left
+127_13	Run Side Step Left
+127_14	Run Side Step Right
+127_15	Run Turn Left
+127_16	Run Turn Right
+127_17	Run Stop Run
+127_18	Run Stop Run
+127_19	Run Quick Stop Run
+127_20	Run Quick Stop Run
+127_21	Run Jump Stop Run
+127_22	Run Jump Stop Run
+127_23	Run Dive Over Roll Run
+127_24	Run Dive Over Roll Run
+127_25	Run Jump Over
+127_26	Run Jump Over
+127_27	Run Jump Over
+127_28	Run Jump Over
+127_29	Run Duck Underneath
+127_30	Run Duck Underneath
+127_31	Run Duck Underneath
+127_32	Run Duck Underneath
+127_33	Run Over
+127_34	Run Over
+127_35	Run Over
+127_36	Run Over
+127_37	Run Duck Underneath
+127_38	Run Duck Underneath
+Subject #128 (Action Adventure Motions running, ducking, rolling, stopping)
+128_02	Run Left
+128_03	Run Right
+128_04	Run Duck Underneath
+128_05	Run Stop Run
+128_06	Run Stop Run
+128_07	Run Stop Run
+128_08	Run Stop Run
+128_09	Run Roll Underneath
+128_10	Run Dive Over Roll Run
+128_11	Run Dive Over Roll Run
+131_05	Start Duck Underneath Stop
+131_06	Start Duck Underneath Stop
+132_14	Walk Duck Footed
+133_01	Walk Crawl
+133_02	Walk Crawl
+134_01	Duck Under
+136_09	Walk Crouched
+136_10	Walk Crouched
+136_11	Walk Backwards Crouched
+136_12	Walk Backwards Crouched
+136_13	Walk on Toes Crouched
+136_14	Walk on Toes Crouched
+136_15	Walk Backwards on Toes Crouched
+136_16	Walk Backwards on Toes Crouched
+137_13	Drunk Coffee Mug
+137_14	Drunk Pick Up
+137_15	Drunk Wait
+137_16	Drunk Walk
+Subject #139 (Action Walks, sneaking, wounded, looking around)
+139_05	Pulling a Gun
+139_09	Ducking
+139_10	Run
+139_11	Run To Sneak
+139_12	Run in Circles
+139_13	Run in Circles
+139_14	Sneak Sideways
+139_15	Sneak Sideways
+139_19	Walk Wounded Leg
+139_20	Walk Wounded Leg
+139_22	Walk Wounded Leg
+139_23	Walk Wounded Leg
+139_24	Walk Wounded Leg
+139_29	Sneaking
+139_31	Sneaking
+139_32	Sneaking
+139_33	Sneaking
+139_34	Sneaking
+141_01	Run
+141_02	Run
+141_03	Run
+141_11	Throw and Catch
+141_28	Slap Hands, Throw it Back
+141_34	Run
+142_22	Sneaky
+143_01	Run
+143_02	Run to Stop
+143_03	Start to Run
+aarfontein_dawn_2 ['grass', 'hilltop', 'arid landscape', 'blue hour', 'mountain', 'view', 'horizon glow', 'outdoor', 'nature']
+aarfontein_dusk ['rocky', 'arid', 'hilltop', 'scrubland', 'outdoor', 'nature', 'natural light', 'low contrast', 'skies']
+aarfontein_sunrise ['grass', 'hilltop', 'sun', 'arid landscape', 'mountain', 'view', 'outdoor', 'nature', 'natural light']
+abandoned_church ['tree', 'autumn', 'church', 'abandoned', 'leaves', 'outdoor', 'nature', 'morning-afternoon', 'partly cloudy']
+abandoned_hopper_terminal_01 ['tree', 'sun', 'winter', 'road', 'tracks', 'rail', 'industrial', 'backplates', 'outdoor']
+abandoned_hopper_terminal_03 ['industrial', 'sun', 'tree', 'winter', 'field', 'backplates', 'outdoor', 'nature', 'morning-afternoon']
+abandoned_parking ['parking', 'asphalt', 'road', 'tree', 'bush', 'derelict', 'abandoned', 'industrial', 'backplates']
+abandoned_slipway ['ocean', 'bay', 'lake', 'industrial', 'abandoned', 'outdoor', 'urban', 'midday', 'overcast']
+abandoned_tank_farm_01 ['sun', 'tree', 'parking', 'abandoned', 'backplates', 'outdoor', 'urban', 'nature', 'morning-afternoon']
+abandoned_tank_farm_02 ['sun', 'tree', 'abandoned', 'road', 'backplates', 'outdoor', 'urban', 'nature', 'morning-afternoon']
+abandoned_tank_farm_03 ['sun', 'parking', 'abandoned', 'asphalt', 'backplates', 'outdoor', 'skies', 'urban', 'midday']
+abandoned_tank_farm_04 ['sun', 'grass', 'field', 'hill', 'backplates', 'outdoor', 'skies', 'nature', 'morning-afternoon']
+abandoned_tank_farm_05 ['sun', 'sand', 'dirt', 'building', 'mounds', 'winter', 'backplates', 'outdoor', 'nature']
+abandoned_waterworks ['tree', 'concrete', 'overgrown', 'abandoned', 'backplates', 'outdoor', 'nature', 'morning-afternoon', 'overcast']
+acoustical_shell ['stage', 'promenade', 'tree', 'garden', 'bay', 'indoor', 'outdoor', 'natural light', 'urban']
+afrikaans_church_exterior ['church', 'dutch architecture', 'asphalt', 'historical', 'white building', 'paved walkway', 'outdoor', 'natural light', 'urban']
+ahornsteig ['tree', 'bench', 'leaves', 'autumn', 'path', 'road', 'berlin', 'cobblestone', 'forest']
+air_museum_playground ['tree', 'swing', 'playground', 'grass', 'plane', 'hangar', 'backplates', 'sun', 'outdoor']
+aloe_farm_shade_house ['sun', 'shade', 'net', 'greenhouse', 'farm', 'plants', 'agriculture', 'nursery', 'outdoor']
+alps_field ['sun', 'grass', 'field', 'mountain', 'forest', 'alps', 'valley', 'natural light', 'outdoor']
+altanka ['tree', 'park', 'path', 'europe', 'bench', 'brick', 'outdoor', 'urban', 'sunrise-sunset']
+alte_veste_station ['tracks', 'station', 'path', 'sidewalk', 'railing', 'suburb', 'europe', 'outdoor', 'urban']
+amphitheatre_zanzibar_fort ['fort', 'seat', 'stage', 'cobblestone', 'concrete', 'natural light', 'outdoor', 'urban', 'low contrast']
+approaching_storm ['tree', 'sun', 'grass', 'path', 'park', 'outdoor', 'skies', 'nature', 'morning-afternoon']
+arboretum ['lake', 'water', 'path', 'dam', 'bridge', 'tree', 'dirt', 'road', 'outdoor']
+aristea_wreck ['sun', 'rock', 'ocean', 'shipwreck', 'outdoor', 'skies', 'nature', 'midday', 'partly cloudy']
+aristea_wreck_puresky ['pure skies', 'outdoor', 'skies', 'nature', 'midday', 'partly cloudy', 'medium contrast', 'natural light', 'pure skies']
+autumn_crossing ['tree', 'bench', 'road', 'bush', 'leaves', 'autumn', 'path', 'outdoor', 'nature']
+autumn_forest_02 ['tree', 'autumn', 'leaves', 'forest', 'mud', 'outdoor', 'nature', 'midday', 'overcast']
+autumn_forest_03 ['autumn', 'forest', 'leaves', 'mud', 'tree', 'river', 'tower', 'lookout', 'stream']
+autumn_ground ['leaves', 'autumn', 'tree', 'log', 'bush', 'shrub', 'earth', 'ground', 'trail']
+autumn_hill_view ['sun', 'hilltop', 'autumn', 'field', 'vista', 'mountain', 'valley', 'view', 'outdoor']
+autumn_hockey ['tree', 'leaves', 'autumn', 'park', 'hockey', 'outdoor', 'nature', 'overcast', 'midday']
+autumn_road ['tree', 'road', 'asphalt', 'highway', 'autumn', 'backplates', 'outdoor', 'nature', 'morning-afternoon']
+balcony ['house', 'tree', 'car', 'solar', 'balcony', 'outdoor', 'nature', 'urban', 'partly cloudy']
+ballawley_park ['sun', 'tree', 'path', 'park', 'grass', 'trunk', 'outdoor', 'natural light', 'nature']
+bambanani_sunset ['sun', 'field', 'power line', 'grass', 'tower', 'outdoor', 'natural light', 'nature', 'skies']
+barnaslingan_01 ['sun', 'wood chips', 'timber', 'dirt road', 'log pile', 'stacked logs', 'logging', 'forestry', 'conifer']
+barnaslingan_02 ['logging', 'log pile', 'forestry', 'conifer', 'timber', 'tractor', 'dirt road', 'power lines', 'backplates']
+beach_cloudy_bridge ['beach', 'sand', 'river', 'ocean', 'bridge', 'underpass', 'concrete', 'water', 'outdoor']
+beach_parking ['road', 'parking', 'fog', 'backplates', 'outdoor', 'skies', 'urban', 'sunrise-sunset', 'overcast']
+belfast_farmhouse ['tree', 'sun', 'grass', 'hill', 'natural light', 'outdoor', 'nature', 'high contrast', 'partly cloudy']
+belfast_open_field ['tree', 'grass', 'field', 'hill', 'natural light', 'outdoor', 'nature', 'low contrast', 'overcast']
+belfast_sunset ['grass', 'hill', 'hilltop', 'field', 'view', 'dry', 'dry grass', 'natural light', 'outdoor']
+belfast_sunset_puresky ['pure skies', 'natural light', 'outdoor', 'nature', 'low contrast', 'partly cloudy', 'sunrise-sunset', 'skies', 'pure skies']
+bell_park_dawn ['dam', 'lake', 'grass', 'hill', 'outdoor', 'skies', 'nature', 'sunrise-sunset', 'partly cloudy']
+bell_park_pier ['water', 'dam', 'lake', 'pier', 'boat', 'hill', 'mountain', 'outdoor', 'skies']
+belvedere ['tree', 'path', 'road', 'pillar', 'statue', 'sun', 'city', 'view', 'building']
+bethnal_green_entrance ['tree', 'europe', 'street', 'brick', 'fence', 'london', 'outdoor', 'urban', 'morning-afternoon']
+between_bridges ['field', 'bridge', 'underpass', 'pillar', 'sun', 'outdoor', 'urban', 'sunrise-sunset', 'partly cloudy']
+binnenalster ['lake', 'park', 'tree', 'bench', 'outdoor', 'urban', 'morning-afternoon', 'overcast', 'low contrast']
+bismarckturm ['tree', 'grass', 'path', 'view', 'park', 'outdoor', 'nature', 'sunrise-sunset', 'partly cloudy']
+bismarckturm_hillside ['grass', 'path', 'asphalt', 'park', 'tree', 'outdoor', 'low contrast', 'nature', 'natural light']
+blau_river ['winter', 'tree', 'river', 'hill', 'field', 'moss', 'outdoor', 'nature', 'morning-afternoon']
+blaubeuren_church_square ['snow', 'winter', 'town', 'europe', 'christmas', 'road', 'path', 'outdoor', 'urban']
+blaubeuren_night ['tree', 'grass', 'path', 'park', 'bench', 'outdoor', 'urban', 'night', 'partly cloudy']
+blaubeuren_outskirts ['tree', 'rock', 'path', 'autumn', 'park', 'outdoor', 'nature', 'morning-afternoon', 'overcast']
+bloem_hill_01 ['city', 'radio', 'tower', 'view', 'hilltop', 'bush', 'outdoor', 'natural light', 'nature']
+bloem_hill_02 ['city', 'radio', 'tower', 'view', 'hilltop', 'bush', 'outdoor', 'natural light', 'nature']
+bloem_hill_03 ['city', 'radio', 'tower', 'view', 'hilltop', 'bush', 'outdoor', 'natural light', 'nature']
+bloem_train_track_cloudy ['grass', 'field', 'sun', 'tree', 'train', 'tracks', 'bridge', 'nature', 'outdoor']
+blouberg_sunrise_1 ['beach', 'ocean', 'cape town', 'building', 'backplates', 'outdoor', 'skies', 'nature', 'sunrise-sunset']
+blouberg_sunrise_2 ['beach', 'ocean', 'cape town', 'building', 'backplates', 'outdoor', 'skies', 'nature', 'sunrise-sunset']
+blue_lagoon ['sun', 'ocean', 'post', 'pier', 'backplates', 'outdoor', 'skies', 'urban', 'morning-afternoon']
+blue_lagoon_night ['lamp', 'stars', 'ocean', 'city', 'promenade', 'backplates', 'outdoor', 'urban', 'night']
+borghese_gardens ['sun', 'tree', 'rome', 'europe', 'park', 'outdoor', 'nature', 'morning-afternoon', 'partly cloudy']
+braustuble_alley ['europe', 'architecture', 'christmas', 'street', 'cobblestone', 'germany', 'alley', 'historic village', 'old town']
+bryanston_park_sunrise ['grass', 'field', 'tree', 'park', 'early morning', 'pink', 'outdoor', 'natural light', 'nature']
+buikslotermeerplein ['grass', 'park', 'skate', 'graffiti', 'field', 'building', 'architecture', 'city', 'europe']
+cambridge ['architecture', 'europe', 'london', 'university', 'grass', 'path', 'cobblestone', 'outdoor', 'urban']
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+    if any(x in t for x in ('overcast','sunset','sunrise/sunset','partly cloudy')) and 'outdoor' in t: print(k,t[:9])
+                                                                                                       ~~~~~^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+aerial_asphalt_01 aerial_ground_rock aerial_mud_1 aerial_sand anti_slip_concrete asphalt_01 asphalt_02 asphalt_03 asphalt_04 asphalt_05 asphalt_06 asphalt_07 asphalt_floor asphalt_pit_lane asphalt_snow asphalt_track bamboo_wall bamboo_wall_02 bamboo_wall_03 baseball_playground beam_wall_01 beige_wall_001 beige_wall_002 bicolour_gravel blue_plaster_wall blue_plaster_weathered brick_4 brick_crosswalk brick_floor brick_floor_003 brick_floor_02 brick_floor_04 brick_gravel brick_moss_001 brick_pavement brick_pavement_02 brick_pavement_03 brick_pavement_04 brick_villa_floor brick_wall_001 brick_wall_003 brick_wall_005 brick_wall_006 brick_wall_02 brick_wall_04 brick_wall_07 brick_wall_08 brick_wall_09 brick_wall_10 brick_wall_11 brick_wall_12 brick_wall_13 broken_brick_wall broken_wall brown_brick_02 brown_mud brown_mud_02 brown_mud_03 brown_mud_dry brown_mud_leaves_01 brown_mud_rocks_01 brushed_concrete brushed_concrete_03 brushed_concrete_04 brushed_concrete_2 burned_ground_01 castle_brick_01 castle_brick_02_red castle_brick_02_white castle_brick_07 castle_brick_broken_06 castle_wall_slates castle_wall_varriation chipped_concrete church_bricks_02 church_bricks_03 clay_block_wall clay_plaster clean_asphalt climbing_wall climbing_wall_02 climbing_wall_base coast_sand_01 coast_sand_02 coast_sand_03 coast_sand_04 coast_sand_05 coast_sand_rocks_02 cobblestone_embedded_asphalt concrete concrete_block_wall concrete_block_wall_02 concrete_block_wall_03 concrete_brick_wall_001 concrete_debris concrete_floor concrete_floor_01 concrete_floor_02 concrete_floor_03 concrete_floor_damaged_01 concrete_floor_painted concrete_floor_worn_001 concrete_floor_worn_02 concrete_layers concrete_layers_02 concrete_moss concrete_panels concrete_pavement concrete_pavement_02 concrete_pavement_03 concrete_pavers concrete_pavers_02 concrete_pavers_03 concrete_rock_path concrete_slab_wall concrete_slab_wall_02 concrete_tile_facade concrete_tiles concrete_tiles_02 concrete_wall_001 concrete_wall_003 concrete_wall_004 concrete_wall_005 concrete_wall_006 concrete_wall_007 concrete_wall_008 concrete_wall_009 coral_fort_wall_01 coral_fort_wall_02 coral_fort_wall_03 coral_gravel coral_ground_02 coral_mud_01 coral_stone_wall cracked_concrete cracked_concrete_02 cracked_concrete_wall cracked_red_ground damaged_concrete_floor damaged_concrete_floor_02 damaged_concrete_floor_03 damaged_plaster damp_beach_sand damp_beach_sand_02 damp_sand dark_brick_wall decrepit_wallpaper defense_wall defense_wall_02 dense_sand diamond_concrete_pavers dirt dirt_aerial_02 dirt_aerial_03 dirt_floor dirty_carpet dirty_concrete dirty_tiles double_brick_floor dry_ground_01 dry_ground_rocks dry_mud_field_001 excavated_soil_wall exterior_wall_cladding exterior_wall_cladding_02 exterior_wall_cladding_03 factory_brick factory_wall floor_bricks_02 flower_scattered_asphalt flower_scattered_dirt flower_scattered_gravel forest_ground_04 forest_ground_05 forest_ground_06 forrest_ground_01 forrest_ground_03 forrest_sand_01 granite_wall granular_concrete grass_concrete_pavement grass_ground gravel gravel_concrete gravel_concrete_02 gravel_concrete_03 gravel_concrete_04 gravel_embedded_concrete gravel_embedded_concrete_02 gravel_floor gravel_floor_02 gravel_floor_03 gravel_floor_04 gravel_ground_01 gravel_road gravel_stones gravelly_sand green_metal_rust grey_plaster grey_plaster_02 grey_plaster_03 grooved_concrete_driveway ground_grey hacked_concrete hangar_concrete_floor herringbone_brick herringbone_brick_02 herringbone_brick_03 herringbone_concrete_tile herringbone_concrete_tile_02 herringbone_concrete_tile_03 hexagonal_concrete_paving interlocking_concrete_pavers japanese_stone_wall japanese_wooden_wall large_red_bricks large_sandstone_blocks large_sandstone_blocks_01 leaf_scattered_gravel leaves_forest_ground medieval_red_brick medieval_wall_01 medieval_wall_02 metal_grate_rusty mixed_brick_wall mossy_brick mossy_brick_floor mossy_sandstone mossy_stone_wall mud_cracked_dry_03 mud_cracked_dry_riverbed_002 mud_forest muddy_tracks old_sandstone_02 old_stone_wall old_stone_wall_02 overgrown_concrete_pavers painted_brick painted_concrete painted_concrete_02 painted_plaster_wall painted_worn_brick park_dirt park_sand patterned_brick_floor patterned_brick_floor_02 patterned_brick_floor_03 patterned_brick_wall patterned_brick_wall_02 patterned_brick_wall_03 patterned_clay_plaster patterned_clay_wall patterned_concrete_pavers patterned_concrete_pavers_02 patterned_concrete_pavers_03 patterned_concrete_wall patterned_plaster_wall pebble_bricks pebble_embedded_concrete pebble_embedded_concrete_02 pebble_ground_01 peeling_painted_wall plaster_brick_01 plaster_brick_pattern plaster_grey_04 plaster_stone_wall_01 plaster_stone_wall_02 plastered_stone_wall plastered_wall plastered_wall_02 plastered_wall_03 plastered_wall_04 plastered_wall_05 playground_sand precast_concrete_wall preconcrete_wall_001 preconcrete_wall_001_long quarry_wall quarry_wall_02 rabdentse_ruins_wall raked_dirt random_bricks_thick raw_plank_wall rebar_reinforced_concrete recycled_brick_floor red_brick red_brick_03 red_brick_floor red_brick_pavers red_brick_plaster_patch_02 red_bricks_02 red_bricks_04 red_dirt_mud_01 red_mud_stones red_plaster_weathered red_sand red_sandstone_pavement red_sandstone_tiles red_sandstone_wall ribbed_block_wall ribbed_concrete_wall rock_embedded_concrete rock_embedded_concrete_wall rock_ground rock_ground_02 rock_wall rock_wall_02 rock_wall_03 rock_wall_04 rock_wall_05 rock_wall_06 rock_wall_07 rock_wall_08 rock_wall_09 rock_wall_10 rock_wall_11 rock_wall_12 rock_wall_13 rock_wall_14 rock_wall_15 rock_wall_16 rock_wall_17 rocks_ground_01 rocks_ground_02 rocks_ground_03 rocks_ground_04 rocks_ground_05 rocks_ground_06 rocks_ground_08 rocks_ground_09 rocky_gravel rough_block_wall rough_concrete rough_plaster_03 rough_plaster_brick rough_plaster_brick_02 rough_plaster_brick_04 rough_plaster_broken rough_plasterbrick_05 rounded_square_tiled_wall rubble rust_coarse_01 rusted_shutter rustic_stone_wall rustic_stone_wall_02 rusty_corrugated_iron rusty_metal rusty_metal_02 rusty_metal_03 rusty_metal_04 rusty_metal_05 rusty_metal_grid rusty_metal_sheet rusty_metal_shutter rusty_painted_metal sand_01 sand_02 sand_03 sandstone_blocks_04 sandstone_blocks_05 sandstone_blocks_08 sandstone_brick_wall_01 sandstone_cracks sandy_gravel sandy_gravel_02 seaworn_sandstone_brick short_bricks_floor slumped_mortar_brick smooth_concrete_floor square_brick_floor square_brick_paving square_concrete_pavers square_tiled_wall stacked_brick_wall stacked_stone_wall stadium_limestone_gravel_floor stenciled_brick_floor stone_block_wall stone_brick_wall_001 stone_embedded_concrete stone_tile_wall stone_wall stone_wall_02 stone_wall_03 stone_wall_04 stone_wall_05 stony_dirt_path t_brick_floor_002 t_concrete_wall_002 tarred_gravel wall_bricks_plaster white_bricks white_plaster_02 white_plaster_rough_01 white_plaster_rough_02 white_rough_plaster white_sandstone_blocks_02 white_sandstone_bricks white_sandstone_bricks_03 whitewashed_brick wood_inlaid_concrete_wall wood_inlaid_stone_wall wood_plank_wall wood_planks_dirt wood_textured_concrete wood_trunk_wall worn_asphalt worn_brick_floor worn_brick_path worn_brick_wall worn_concrete_floor worn_cracked_plaster worn_mossy_plasterwall worn_plaster_wall yellow_brick yellow_bricks yellow_plaster yellow_plaster_02 yellow_stone_wall
