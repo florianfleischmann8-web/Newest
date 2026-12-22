@@ -1,0 +1,47 @@
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:05.431  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 5 s objs 7075
+s11 86 145.5 s
+s11 87 142.0 s
+s11 88 146.7 s
+s11 89 146.8 s
+s11 90 143.7 s
+s11 91 142.7 s
+s11 92 141.5 s
+s11 93 143.0 s
+s11 94 140.6 s
+s11 95 140.7 s
+s11 96 138.9 s
+s11 97 133.0 s
+s11 98 128.2 s
+s11 99 122.6 s
+[ WARN:0@0.243] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.463] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.678] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.893] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.104] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.312] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.524] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.736] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.950] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.167] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.377] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.585] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.798] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.008] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+total 2632
+drwxr-xr-x  2 runner runner    4096 Dec 22 21:50 .
+drwxrwxrwt 16 root   root      4096 Dec 22 21:50 ..
+-rw-r--r--  1 runner runner 2684717 Dec 22 21:50 s11_0086.mkv
