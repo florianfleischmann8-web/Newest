@@ -1,0 +1,16 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:05.560  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 5 s objs 5960
+s2 36 76.3 s
+s2 46 73.1 s
+s2 62 86.3 s
