@@ -9,8 +9,11 @@ muzzle
 plume
 puff
 tex
-00:06.320  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:06.709  cycles           | WARNING CUEW initialization failed: Error opening the library
 setup 6 s objs 5666
-s5b 20 44.0 s
-s5b 29 40.0 s
-s5b 50 44.6 s
+s5b 20 46.2 s
+s5b 29 46.0 s
+s5b 50 44.9 s
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
