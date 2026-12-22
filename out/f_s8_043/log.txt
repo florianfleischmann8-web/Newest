@@ -1,0 +1,101 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:06.737  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 6 s objs 5760
+s8 43 85.7 s
+s8 44 83.2 s
+s8 45 84.9 s
+s8 46 85.4 s
+s8 47 83.6 s
+s8 48 85.6 s
+s8 49 86.1 s
+s8 50 85.8 s
+s8 51 85.3 s
+s8 52 83.0 s
+s8 53 83.0 s
+s8 54 83.5 s
+s8 55 83.5 s
+s8 56 84.0 s
+s8 57 83.8 s
+s8 58 84.4 s
+s8 59 84.8 s
+s8 60 85.4 s
+s8 61 87.7 s
+s8 62 88.9 s
+s8 63 89.8 s
+s8 64 92.0 s
+s8 65 95.2 s
+s8 66 97.3 s
+s8 67 100.4 s
+s8 68 101.4 s
+s8 69 104.3 s
+s8 70 104.6 s
+s8 71 106.9 s
+s8 72 105.9 s
+s8 73 107.1 s
+s8 74 107.7 s
+s8 75 106.4 s
+s8 76 103.2 s
+s8 77 103.1 s
+s8 78 102.2 s
+s8 79 102.7 s
+s8 80 103.4 s
+s8 81 98.5 s
+s8 82 98.1 s
+s8 83 98.0 s
+s8 84 98.8 s
+[ WARN:0@0.335] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.630] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.930] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.219] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.508] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.790] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.078] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.366] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.654] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.940] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.229] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.523] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.813] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@4.099] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@4.387] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@4.668] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@4.956] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@5.241] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@5.533] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@5.828] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@6.119] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@6.410] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@6.701] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@6.998] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@7.291] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@7.586] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@7.880] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@8.173] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@8.466] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@8.762] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@9.057] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@9.356] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@9.650] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@9.947] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@10.239] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@10.537] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@10.833] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@11.130] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@11.426] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@11.725] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@12.021] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@12.317] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+total 7220
+drwxr-xr-x  2 runner runner    4096 Dec 22 20:14 .
+drwxrwxrwt 15 root   root      4096 Dec 22 20:14 ..
+-rw-r--r--  1 runner runner 7382154 Dec 22 20:14 s8_0043.mkv
