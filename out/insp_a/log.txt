@@ -1,0 +1,237 @@
+swat 30410
+rus 9949
+m4 23890
+m4b 15799
+bullet 40263
+m40 5237
+m67 2282
+fsb 22625
+total 169820
+drwxr-xr-x  2 runner runner     4096 Dec 22 16:05 .
+drwxr-x--- 13 runner runner     4096 Dec 22 16:05 ..
+-rw-r--r--  1 runner runner 41230300 Dec 22 16:05 bullet.glb
+-rw-r--r--  1 runner runner 23168296 Dec 22 16:05 fsb.glb
+-rw-r--r--  1 runner runner 24464112 Dec 22 16:05 m4.glb
+-rw-r--r--  1 runner runner  5363588 Dec 22 16:05 m40.glb
+-rw-r--r--  1 runner runner 16178808 Dec 22 16:05 m4b.glb
+-rw-r--r--  1 runner runner  2337500 Dec 22 16:05 m67.glb
+-rw-r--r--  1 runner runner 19803736 Dec 22 16:05 paths.json.gz
+-rw-r--r--  1 runner runner 10188516 Dec 22 16:05 rus.glb
+-rw-r--r--  1 runner runner 31140020 Dec 22 16:05 swat.glb
+/home/runner/work/Newest/Newest/film/insp.py:19: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; b=w.node_tree.nodes.get('Background') or w.node_tree.nodes.new('ShaderNodeBackground'); b.inputs[0].default_value=(.75,.8,.9,1); b.inputs[1].default_value=.6
+00:06.581  render           | Saved: '/tmp/pub/bullet_0.jpg'
+00:09.911  render           | Saved: '/tmp/pub/bullet_1.jpg'
+===== bullet size [205.053, 205.629, 584.706] lo [-160.683, -124.124, -228.0] objs 20 polys 1403920
+   Object_2 79800 -160.683:-76.259 -124.124:3.357 -226.876:-163.124 ['Gold']
+   Object_3 81600 -130.845:-41.811 -18.266:81.505 -227.340:-162.660 ['Gold']
+   Object_4 129263 -135.941:-69.045 -34.731:24.039 -224.400:-165.600 ['Gold']
+   Object_5 26497 -111.524:-69.045 -34.731:8.089 -216.848:-192.557 ['Gold']
+   Object_6 80000 -43.500:43.500 -43.500:43.500 -192.304:-187.304 ['Gold.1']
+   Object_7 129345 -34.957:34.957 -34.957:34.957 -222.865:-188.865 ['Gold.1_1']
+   Object_8 30655 -11.936:34.957 -28.004:11.936 -222.865:-188.865 ['Gold.1_1']
+   Object_9 129345 -44.370:44.370 -44.370:44.370 -228.000:-218.000 ['Gold.1_2']
+   Object_10 30655 -19.140:44.370 -35.614:19.140 -228.000:-218.000 ['Gold.1_2']
+   Object_11 80000 -40.820:40.820 -40.820:40.820 -220.000:-190.000 ['Gold.1_3']
+   Object_12 80000 -44.370:44.370 -44.370:44.370 -225.000:225.000 ['Gold.1_4']
+   Object_13 79800 -31.876:31.876 -31.876:31.876 230.706:356.706 ['Gold_1']
+   Object_14 81600 -32.340:32.340 -32.340:32.340 142.390:226.390 ['Gold_1']
+   Object_15 129263 -29.400:29.400 -29.400:29.400 204.899:246.899 ['Gold_1']
+   Object_16 26497 -1.225:29.400 -21.848:2.443 207.821:246.899 ['Gold_1']
+   Object_17 79800 -152.088:-50.764 -108.772:62.970 -223.688:-166.312 ['Metal']
+   Object_18 4900 -91.109:-45.182 55.647:79.230 -220.200:-169.800 ['Metal']
+   Object_19 79800 -28.688:28.688 -28.688:28.688 163.475:339.875 ['Metal_1']
+   Object_20 4900 -25.200:25.200 -25.200:25.200 144.330:152.434 ['Metal_1']
+   Object_21 40200 -19.140:19.140 -19.140:19.140 -228.000:-218.000 ['Plastic']
+  IMG [('Image_0', 1024), ('Image_1', 1024)]
+00:14.409  render           | Saved: '/tmp/pub/fsb_0.jpg'
+00:17.615  render           | Saved: '/tmp/pub/fsb_1.jpg'
+===== fsb size [0.675, 0.665, 1.77] lo [-0.385, -0.369, 0.001] objs 41 polys 114266
+   Object_7 4292 -0.256:-0.026 -0.007:0.162 0.001:0.212 ['boots']
+   Object_9 4292 0.107:0.261 -0.290:-0.047 0.002:0.217 ['boots']
+   Object_11 8738 -0.127:0.111 -0.154:0.098 1.507:1.770 ['helmet']
+   Object_13 3052 -0.075:0.055 -0.126:-0.057 1.584:1.680 ['face']
+   Object_15 2040 -0.055:0.031 -0.112:-0.085 1.612:1.642 ['eyes']
+   Object_17 1037 -0.093:0.076 -0.134:0.091 1.432:1.748 ['mask']
+   Object_19 5096 -0.060:0.033 -0.251:-0.137 1.606:1.715 ['night_vis_goggles']
+   Object_21 235 -0.235:0.017 -0.099:0.172 0.109:0.928 ['uniform']
+   Object_23 24 -0.195:-0.098 0.108:0.205 0.952:1.174 ['uniform']
+   Object_25 284 -0.094:0.175 0.134:0.286 0.964:1.170 ['uniform']
+   Object_27 337 -0.220:0.217 -0.173:0.187 0.931:1.501 ['uniform']
+   Object_29 100 -0.179:0.178 -0.139:0.172 1.044:1.191 ['uniform']
+   Object_31 204 -0.173:0.190 -0.134:0.202 1.304:1.509 ['uniform']
+   Object_33 168 -0.182:0.181 -0.150:0.063 1.167:1.476 ['uniform']
+   Object_35 238 0.055:0.141 -0.163:-0.090 1.355:1.469 ['uniform']
+   Object_37 238 0.145:0.219 0.048:0.141 1.027:1.171 ['uniform']
+   Object_39 238 -0.168:-0.101 -0.108:-0.032 1.374:1.468 ['uniform']
+   Object_41 300 -0.092:0.146 0.131:0.287 0.965:1.413 ['uniform']
+   Object_43 2456 -0.186:0.217 -0.146:0.296 0.862:1.502 ['uniform']
+   Object_45 148 -0.171:0.130 -0.115:0.192 1.171:1.227 ['uniform']
+   Object_47 248 -0.034:0.223 -0.184:0.128 0.110:0.944 ['uniform']
+   Object_49 102 0.021:0.101 -0.060:0.130 1.442:1.548 ['uniform']
+   Object_51 102 -0.113:0.037 -0.024:0.133 1.442:1.548 ['uniform']
+   Object_53 66 -0.093:0.067 -0.090:-0.023 1.407:1.494 ['uniform']
+   Object_55 289 0.048:0.220 -0.333:-0.168 0.935:1.038 ['gloves']
+   Object_57 289 -0.264:-0.063 -0.204:-0.101 1.003:1.179 ['gloves']
+   Object_59 570 -0.385:0.290 -0.232:0.176 0.845:1.548 ['uniform']
+   Object_126 2790 -0.212:-0.139 -0.096:-0.009 1.035:1.229 ['pouch.002']
+   Object_128 2789 0.012:0.101 -0.192:-0.116 1.037:1.231 ['pouch.002']
+   Object_130 2790 0.089:0.167 -0.155:-0.066 1.035:1.229 ['pouch.002']
+   Object_132 2789 -0.165:-0.076 -0.155:-0.079 1.037:1.232 ['pouch.002']
+   Object_134 38828 -0.246:0.259 -0.369:-0.090 0.727:1.294 ['Krinkov']
+   Object_135 76 -0.140:0.240 -0.340:-0.145 0.804:1.266 ['Null.001']
+   Object_137 5093 -0.110:0.080 -0.268:-0.146 0.854:1.093 ['Magazine']
+   Object_139 9468 -0.368:-0.115 -0.179:-0.034 1.104:1.310 ['Krinkov']
+   Object_141 3598 -0.014:0.136 -0.186:-0.123 1.077:1.233 ['Magazine']
+   Object_143 3598 0.069:0.190 -0.176:-0.049 1.074:1.231 ['Magazine']
+   Object_145 3598 -0.194:-0.060 -0.169:-0.056 1.075:1.231 ['Magazine']
+   Object_147 3598 -0.215:-0.138 -0.124:0.024 1.074:1.230 ['Magazine']
+   Object_149 40 -0.025:0.091 0.132:0.182 1.411:1.462 ['fsb_patch']
+   Object_151 28 -0.315:-0.241 -0.030:0.030 1.339:1.401 ['fsb_patch']
+  ARM GLTF_created_0 66 GLTF_created_0_rootJoint mixamorig:Hips_64 mixamorig:Spine_53 mixamorig:Spine1_52 mixamorig:Spine2_51 mixamorig:Neck_2 mixamorig:Head_1 mixamorig:HeadTop_End_0 mixamorig:LeftShoulder_26 mixamorig:LeftArm_25 mixamorig:LeftForeArm_24 mixamorig:LeftHand_23 mixamorig:LeftHandThumb1_6 mixamorig:LeftHandThumb2_5 mixamorig:LeftHandThumb3_4 mixamorig:LeftHandThumb4_3 mixamorig:LeftHandIndex1_10 mixamorig:LeftHandIndex2_9 mixamorig:LeftHandIndex3_8 mixamorig:LeftHandIndex4_7 mixamorig:LeftHandMiddle1_14 mixamorig:LeftHandMiddle2_13 mixamorig:LeftHandMiddle3_12 mixamorig:LeftHandMiddle4_11 mixamorig:LeftHandRing1_18 mixamorig:LeftHandRing2_17 mixamorig:LeftHandRing3_16 mixamorig:LeftHandRing4_15 mixamorig:LeftHandPinky1_22 mixamorig:LeftHandPinky2_21 mixamorig:LeftHandPinky3_20 mixamorig:LeftHandPinky4_19 mixamorig:RightShoulder_50 mixamorig:RightArm_49 mixamorig:RightForeArm_48 mixamorig:RightHand_47 mixamorig:RightHandThumb1_30 mixamorig:RightHandThumb2_29 mixamorig:RightHandThumb3_28 mixamorig:RightHandThumb4_27 mixamorig:RightHandIndex1_34 mixamorig:RightHandIndex2_33 mixamorig:RightHandIndex3_32 mixamorig:RightHandIndex4_31 mixamorig:RightHandMiddle1_38 mixamorig:RightHandMiddle2_37 mixamorig:RightHandMiddle3_36 mixamorig:RightHandMiddle4_35 mixamorig:RightHandRing1_42 mixamorig:RightHandRing2_41 mixamorig:RightHandRing3_40 mixamorig:RightHandRing4_39 mixamorig:RightHandPinky1_46 mixamorig:RightHandPinky2_45 mixamorig:RightHandPinky3_44 mixamorig:RightHandPinky4_43 mixamorig:LeftUpLeg_58 mixamorig:LeftLeg_57 mixamorig:LeftFoot_56 mixamorig:LeftToeBase_55 mixamorig:LeftToe_End_54 mixamorig:RightUpLeg_63 mixamorig:RightLeg_62 mixamorig:RightFoot_61 mixamorig:RightToeBase_60 mixamorig:RightToe_End_59
+  ACT [('Animation', 186)]
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_10', 1024), ('Image_11', 1024), ('Image_12', 1024), ('Image_13', 1024), ('Image_14', 1024), ('Image_15', 1024), ('Image_16', 1024), ('Image_17', 1024), ('Image_18', 1024), ('Image_19', 1024), ('Image_2', 1024), ('Image_20', 1024)]
+00:21.345  render           | Saved: '/tmp/pub/m4_0.jpg'
+00:24.371  render           | Saved: '/tmp/pub/m4_1.jpg'
+===== m4 size [0.135, 0.765, 0.262] lo [-0.035, -0.44, -0.177] objs 18 polys 70888
+   rail cover_Material.012_0 4814 -0.034:0.034 -0.263:-0.109 -0.001:0.037 ['Material.012']
+   handgaurd 1_Material.003_0 21400 -0.028:0.028 -0.336:-0.102 -0.007:0.049 ['Material.003']
+   stock_Material.007_0 5143 -0.029:0.029 0.135:0.325 -0.084:0.035 ['Material.007']
+   magazine_Material.015_0 3022 -0.013:0.014 -0.108:-0.023 -0.177:0.010 ['Material.015']
+   magazine follower_Material.015_0 192 -0.010:0.010 -0.085:-0.028 -0.027:0.009 ['Material.015']
+   handgaurd 2_Material.009_0 4492 -0.027:0.027 -0.334:-0.097 -0.003:0.043 ['Material.009']
+   body_Material_0 17660 -0.035:0.020 -0.440:0.264 -0.132:0.049 ['Material']
+   fire selector_Material_0 790 -0.020:0.020 0.035:0.047 -0.034:-0.007 ['Material']
+   trigger_Material_0 456 -0.013:0.013 -0.007:0.047 -0.059:-0.015 ['Material']
+   bolt catch_Material_0 266 -0.005:0.020 -0.026:-0.015 -0.011:0.016 ['Material']
+   magazine release_Material_0 464 -0.017:0.016 -0.051:-0.013 -0.024:-0.011 ['Material']
+   charging handle_Material_0 972 -0.027:0.027 -0.084:0.088 0.032:0.048 ['Material']
+   bolt_Material_0 1577 -0.013:0.013 -0.110:0.047 0.006:0.041 ['Material']
+   ejection port cover_Material_0 1732 -0.025:-0.016 -0.100:-0.003 -0.007:0.015 ['Material']
+   rear iron sight-up_Material.010_0 4298 -0.018:0.016 0.026:0.052 0.043:0.085 ['Material.010']
+   front iron sight-up_Material.001_0 2890 -0.016:0.016 -0.334:-0.310 0.043:0.085 ['Material.001']
+   bullet_Material.002_0 496 0.072:0.082 -0.086:-0.028 0.003:0.012 ['Material.002']
+   bullet caseing_Material.011_0 224 0.090:0.099 -0.073:-0.028 0.003:0.012 ['Material.011']
+  ARM Object_36 3 _rootJoint Bone_00 Bone_end_02
+  ARM Object_43 3 _rootJoint Bone_01 Bone_end_03
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_10', 1024), ('Image_11', 1024), ('Image_12', 1024), ('Image_13', 1024), ('Image_14', 1024), ('Image_15', 1024), ('Image_16', 1024), ('Image_17', 1024), ('Image_18', 512), ('Image_19', 512), ('Image_2', 1024), ('Image_20', 512)]
+00:27.406  render           | Saved: '/tmp/pub/m40_0.jpg'
+00:30.318  render           | Saved: '/tmp/pub/m40_1.jpg'
+===== m40 size [1.229, 1.814, 0.602] lo [-0.654, -0.868, -0.352] objs 6 polys 17130
+   defaultMaterial 208 -0.421:-0.379 0.588:0.632 -0.140:-0.102 ['03___Default']
+   defaultMaterial.001 208 -0.445:-0.403 0.623:0.667 -0.150:-0.112 ['03___Default']
+   defaultMaterial.002 1364 -0.516:-0.261 0.453:0.762 -0.252:-0.062 ['03___Default']
+   defaultMaterial.003 7684 -0.271:0.574 -0.868:0.390 -0.116:0.250 ['07___Default']
+   defaultMaterial.004 1894 -0.289:0.084 -0.001:0.451 -0.179:0.123 ['03___Default']
+   defaultMaterial.005 5772 -0.654:0.334 -0.421:0.946 -0.352:0.244 ['02___Default']
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_2', 1024), ('Image_3', 1024), ('Image_4', 1024), ('Image_5', 1024), ('Image_6', 1024), ('Image_7', 1024), ('Image_8', 1024)]
+00:35.042  render           | Saved: '/tmp/pub/m4b_0.jpg'
+00:38.036  render           | Saved: '/tmp/pub/m4b_1.jpg'
+===== m4b size [78.178, 8.589, 28.869] lo [-30.976, -4.055, -19.598] objs 131 polys 522636
+   108 Marking Lower Receiver Model M 25004 -11.758:7.777 -1.822:1.853 -6.604:3.366 ['108_Marking_Lower_Re']
+   129 Grip Pistol__0 18132 -14.827:-5.916 -1.343:1.343 -13.496:-3.343 ['129_Grip_Pistol__0']
+   120 Catch Bolt__0 4506 -1.005:0.382 -0.716:1.900 -1.524:1.257 ['120_Catch_Bolt__0']
+   110 Gaurd Trigger__0 2668 -5.518:0.029 -0.556:0.556 -6.604:-5.740 ['110_Gaurd_Trigger__0']
+   157 Trigger__0 1664 -7.090:-1.899 -0.866:0.866 -6.171:-1.957 ['157_Trigger__0']
+   171 Disconnect__0 620 -6.886:-2.548 -0.150:0.150 -3.166:-0.403 ['171_Disconnect__0']
+   145 Hammer__0 7559 -5.929:-0.677 -0.866:0.866 -3.156:1.108 ['171_Disconnect__0']
+   153 Selector Fire Control__0 3382 -8.889:-6.017 -1.186:1.699 -2.417:-1.210 ['157_Trigger__0']
+   128 Button Magazine Release__0 764 -0.906:-0.161 -1.797:-0.883 -2.682:-1.445 ['120_Catch_Bolt__0']
+   125 Shaft Magazine Catch__0 212 -0.864:-0.203 -1.797:1.429 -2.394:-1.733 ['120_Catch_Bolt__0']
+   126 Plate Magazine Catch__0 324 -1.153:2.560 1.022:1.429 -2.376:-1.751 ['120_Catch_Bolt__0']
+   149 Sear Automatic__0 916 -7.623:-6.222 -0.478:0.630 -1.455:0.463 ['149_Sear_Automatic__']
+   151 Bushing Automatic Sear__0 440 -7.072:-6.646 -0.478:0.630 -0.905:-0.478 ['149_Sear_Automatic__']
+   119 hammer And Trigger Pin__0 1516 -4.271:-3.720 -1.151:1.151 -2.661:-2.109 ['119_hammer_And_Trigg']
+   122 Plunger Bolt Catch__0 740 -0.728:-0.316 0.190:1.257 -1.342:-0.929 ['120_Catch_Bolt__0']
+   119 hammer And Trigger Pin__0.001 1516 -2.130:-1.578 -1.151:1.151 -1.863:-1.312 ['119_hammer_And_Trigg']
+   152 Pin Automatic sear__0 900 -7.054:-6.663 -1.151:1.151 -0.887:-0.496 ['119_hammer_And_Trigg']
+   114 Pin Spring Tublar Slutted__0 440 -5.245:-4.928 -0.865:0.865 -6.331:-6.013 ['149_Sear_Automatic__']
+   111 Plunger Trigger Guard__0 952 -0.698:-0.107 -0.841:-0.028 -6.467:-5.877 ['119_hammer_And_Trigg']
+   116 Detent Takedown Pin__0 284 6.411:7.300 -1.622:-1.340 -0.776:-0.494 ['119_hammer_And_Trigg']
+   116 Detent Takedown Pin__0.001 284 -9.782:-8.893 -1.015:-0.667 -0.809:-0.461 ['119_hammer_And_Trigg']
+   115 Pin Reciever Pivot__0 590 6.981:7.757 -1.804:1.429 -1.092:-0.178 ['149_Sear_Automatic__']
+   118 Pin Takedown__0 630 -9.286:-8.499 -1.216:1.153 -1.029:-0.241 ['149_Sear_Automatic__']
+   134 Retainer Buffer__0 284 -10.813:-9.925 -0.369:0.369 -0.992:0.550 ['149_Sear_Automatic__']
+   toothed lock washer 1_din_DIN 6797 760 -8.510:-7.623 -0.494:0.494 -6.591:-6.045 ['toothed_lock_washer_']
+   131 Screw Machine Fllister Head Fi 972 -8.800:-6.414 -0.598:0.598 -6.990:-4.053 ['149_Sear_Automatic__']
+   3 Handle Charging__0 3434 -10.991:6.259 -2.594:2.594 2.640:4.545 ['3_Handle_Charging__0']
+   4 Latche Charginge Handle__0 576 -10.595:-7.866 0.311:2.975 3.606:3.937 ['149_Sear_Automatic__']
+   84 Spring Elevation__0 140 -9.339:-9.208 0.534:0.665 3.402:4.114 ['149_Sear_Automatic__']
+   9 Receiver Upper__0 10660 -10.480:8.959 -3.462:1.667 -1.184:4.674 ['129_Grip_Pistol__0']
+   24 Cover Ejection Port__0 7682 -1.446:6.547 -2.137:-0.613 0.575:2.973 ['24_Cover_Ejection_Po']
+   28 latch Cover__0 882 2.404:2.697 -1.198:-0.692 2.074:2.749 ['149_Sear_Automatic__']
+   20 Pin Cover Hing__0 572 -1.717:7.808 -1.923:-1.576 0.819:1.165 ['149_Sear_Automatic__']
+   lock washer for shafts_din_Lock wa 536 6.964:7.024 -2.136:-1.370 0.718:1.379 ['toothed_lock_washer_']
+   32 Barrel__0 3704 7.714:44.407 -1.245:1.245 0.353:2.842 ['3_Handle_Charging__0']
+   33  Extension Barrel__0 1384 6.444:9.292 -1.486:1.486 0.112:3.084 ['3_Handle_Charging__0']
+   34 Pin Barrel Indexing__0 284 8.598:8.913 -0.157:0.157 2.614:3.114 ['149_Sear_Automatic__']
+   12 Cap Plunger__0 3824 -11.384:-9.157 -4.055:-1.792 0.722:2.473 ['149_Sear_Automatic__']
+   13  Plunger__0 1326 -10.830:-7.214 -3.486:-1.327 1.166:2.029 ['149_Sear_Automatic__']
+   17 Pawl Forward Assist__0 476 -8.861:-6.408 -2.644:-1.051 1.433:1.763 ['149_Sear_Automatic__']
+   14 Pin Spring Tublar Slutted__0 284 -10.544:-10.224 -3.131:-2.811 0.998:2.217 ['149_Sear_Automatic__']
+   18 Pin Spring__0 140 -7.906:-7.557 -2.046:-1.697 1.199:2.012 ['149_Sear_Automatic__']
+   16 Pin Detent Pawl__0 284 -9.178:-8.588 -2.838:-2.354 1.441:1.755 ['149_Sear_Automatic__']
+   42 Handguard__0 32080 9.670:26.670 -2.795:2.795 1.598:4.442 ['129_Grip_Pistol__0']
+   43 Liner Outer Handguard__0 3914 10.770:25.870 -2.389:2.389 1.618:3.435 ['171_Disconnect__0']
+  IMG []
+00:41.599  render           | Saved: '/tmp/pub/m67_0.jpg'
+00:44.965  render           | Saved: '/tmp/pub/m67_1.jpg'
+===== m67 size [1.653, 1.774, 2.498] lo [-0.827, -0.832, 0.014] objs 1 polys 12141
+   Object_2 12141 -0.827:0.827 -0.832:0.942 0.014:2.512 ['None']
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_2', 1024)]
+00:48.518  render           | Saved: '/tmp/pub/rus_0.jpg'
+00:51.595  render           | Saved: '/tmp/pub/rus_1.jpg'
+===== rus size [847.847, 836.22, 1804.723] lo [-398.034, -585.77, 21.213] objs 4 polys 51914
+   Object_2 6052 -398.034:374.916 -287.019:250.450 21.213:1825.936 ['material_1']
+   Object_3 24792 -351.081:449.813 -585.770:-50.168 707.632:1285.733 ['material']
+   Object_4 16362 -350.880:449.813 -585.670:-50.168 707.632:1285.733 ['material']
+   Object_5 4708 -351.081:439.563 -585.770:-56.815 707.632:1277.750 ['material']
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_2', 1024), ('Image_3', 1024), ('Image_4', 1024), ('Image_5', 1024)]
+00:56.352  render           | Saved: '/tmp/pub/swat_0.jpg'
+00:59.617  render           | Saved: '/tmp/pub/swat_1.jpg'
+===== swat size [0.794, 0.732, 1.842] lo [-0.405, -0.424, 0.001] objs 42 polys 106711
+   Object_7 4292 -0.267:-0.027 -0.007:0.169 0.001:0.221 ['boots']
+   Object_9 4292 0.111:0.271 -0.302:-0.049 0.002:0.225 ['boots']
+   Object_11 8738 -0.132:0.116 -0.161:0.102 1.568:1.843 ['helmet']
+   Object_13 3052 -0.078:0.057 -0.131:-0.059 1.649:1.749 ['face']
+   Object_15 2040 -0.057:0.032 -0.117:-0.089 1.678:1.709 ['eyes']
+   Object_17 1016 0.109:0.174 -0.149:-0.079 1.097:1.268 ['lambert1.003']
+   Object_19 1016 -0.174:-0.098 -0.151:-0.081 1.097:1.269 ['lambert1.003']
+   Object_21 1016 -0.215:-0.165 -0.082:-0.003 1.093:1.268 ['lambert1.003']
+   Object_23 1016 0.027:0.109 -0.183:-0.138 1.097:1.268 ['lambert1.003']
+   Object_25 1037 -0.097:0.079 -0.140:0.095 1.491:1.820 ['mask']
+   Object_27 5096 -0.062:0.035 -0.261:-0.143 1.672:1.785 ['night_vis_goggles']
+   Object_29 2790 0.019:0.115 -0.191:-0.131 1.078:1.286 ['pouch']
+   Object_31 2790 0.103:0.186 -0.153:-0.072 1.075:1.284 ['pouch']
+   Object_33 2790 -0.175:-0.088 -0.155:-0.076 1.073:1.285 ['pouch']
+   Object_35 2790 -0.220:-0.156 -0.088:0.005 1.067:1.284 ['pouch']
+   Object_37 235 -0.244:0.017 -0.104:0.179 0.113:0.966 ['uniform']
+   Object_39 24 -0.203:-0.102 0.112:0.213 0.991:1.222 ['uniform']
+   Object_41 284 -0.098:0.182 0.139:0.298 1.004:1.217 ['uniform']
+   Object_43 337 -0.229:0.226 -0.180:0.194 0.969:1.563 ['uniform']
+   Object_45 100 -0.186:0.185 -0.145:0.179 1.087:1.240 ['uniform']
+   Object_47 204 -0.180:0.198 -0.139:0.210 1.357:1.570 ['uniform']
+   Object_49 168 -0.190:0.188 -0.156:0.066 1.215:1.536 ['uniform']
+   Object_51 238 0.058:0.147 -0.169:-0.093 1.410:1.529 ['uniform']
+   Object_53 238 0.151:0.228 0.049:0.146 1.069:1.219 ['uniform']
+   Object_55 238 -0.175:-0.105 -0.112:-0.034 1.431:1.528 ['uniform']
+   Object_57 300 -0.096:0.152 0.137:0.299 1.005:1.471 ['uniform']
+   Object_59 2456 -0.193:0.226 -0.152:0.308 0.897:1.563 ['uniform']
+   Object_61 148 -0.178:0.135 -0.120:0.200 1.219:1.277 ['uniform']
+   Object_63 248 -0.035:0.232 -0.192:0.134 0.114:0.983 ['uniform']
+   Object_65 102 0.022:0.106 -0.063:0.135 1.501:1.612 ['uniform']
+   Object_67 102 -0.117:0.039 -0.025:0.138 1.501:1.611 ['uniform']
+   Object_69 66 -0.097:0.070 -0.093:-0.024 1.464:1.555 ['uniform']
+   Object_71 289 0.050:0.229 -0.346:-0.175 0.973:1.081 ['gloves']
+   Object_73 289 -0.275:-0.065 -0.212:-0.106 1.044:1.227 ['gloves']
+   Object_75 570 -0.403:0.302 -0.242:0.183 0.879:1.611 ['uniform']
+   Object_142 11048 -0.270:0.342 -0.409:-0.078 0.735:1.296 ['lambert1.003']
+   Object_143 8500 -0.193:0.061 -0.287:-0.128 1.033:1.259 ['material']
+   Object_144 3200 -0.405:0.045 -0.276:-0.017 1.024:1.408 ['material_11']
+   Object_145 26765 0.000:0.389 -0.424:-0.205 0.834:1.138 ['material_12']
+   Object_146 6617 0.043:0.169 -0.323:-0.225 1.071:1.181 ['material_13']
+   Object_148 86 -0.327:-0.257 -0.032:0.029 1.385:1.461 ['patch']
+   Object_150 88 -0.034:0.100 0.132:0.185 1.475:1.523 ['patch']
+  ARM GLTF_created_0 66 GLTF_created_0_rootJoint mixamorig:Hips_64 mixamorig:Spine_53 mixamorig:Spine1_52 mixamorig:Spine2_51 mixamorig:Neck_2 mixamorig:Head_1 mixamorig:HeadTop_End_0 mixamorig:LeftShoulder_26 mixamorig:LeftArm_25 mixamorig:LeftForeArm_24 mixamorig:LeftHand_23 mixamorig:LeftHandThumb1_6 mixamorig:LeftHandThumb2_5 mixamorig:LeftHandThumb3_4 mixamorig:LeftHandThumb4_3 mixamorig:LeftHandIndex1_10 mixamorig:LeftHandIndex2_9 mixamorig:LeftHandIndex3_8 mixamorig:LeftHandIndex4_7 mixamorig:LeftHandMiddle1_14 mixamorig:LeftHandMiddle2_13 mixamorig:LeftHandMiddle3_12 mixamorig:LeftHandMiddle4_11 mixamorig:LeftHandRing1_18 mixamorig:LeftHandRing2_17 mixamorig:LeftHandRing3_16 mixamorig:LeftHandRing4_15 mixamorig:LeftHandPinky1_22 mixamorig:LeftHandPinky2_21 mixamorig:LeftHandPinky3_20 mixamorig:LeftHandPinky4_19 mixamorig:RightShoulder_50 mixamorig:RightArm_49 mixamorig:RightForeArm_48 mixamorig:RightHand_47 mixamorig:RightHandThumb1_30 mixamorig:RightHandThumb2_29 mixamorig:RightHandThumb3_28 mixamorig:RightHandThumb4_27 mixamorig:RightHandIndex1_34 mixamorig:RightHandIndex2_33 mixamorig:RightHandIndex3_32 mixamorig:RightHandIndex4_31 mixamorig:RightHandMiddle1_38 mixamorig:RightHandMiddle2_37 mixamorig:RightHandMiddle3_36 mixamorig:RightHandMiddle4_35 mixamorig:RightHandRing1_42 mixamorig:RightHandRing2_41 mixamorig:RightHandRing3_40 mixamorig:RightHandRing4_39 mixamorig:RightHandPinky1_46 mixamorig:RightHandPinky2_45 mixamorig:RightHandPinky3_44 mixamorig:RightHandPinky4_43 mixamorig:LeftUpLeg_58 mixamorig:LeftLeg_57 mixamorig:LeftFoot_56 mixamorig:LeftToeBase_55 mixamorig:LeftToe_End_54 mixamorig:RightUpLeg_63 mixamorig:RightLeg_62 mixamorig:RightFoot_61 mixamorig:RightToeBase_60 mixamorig:RightToe_End_59
+  ACT [('Animation', 186)]
+  IMG [('Image_0', 1024), ('Image_1', 1024), ('Image_10', 1024), ('Image_11', 1024), ('Image_12', 1024), ('Image_13', 1024), ('Image_14', 1024), ('Image_15', 1024), ('Image_16', 1024), ('Image_17', 1024), ('Image_18', 1024), ('Image_19', 1024), ('Image_2', 1024), ('Image_20', 1024)]
