@@ -1,0 +1,142 @@
+anfly 23348
+anrig 10416
+anidle 377
+an3.glb
+an5.glb
+an6.glb
+ancrouch.glb
+anfly.glb
+anidle.glb
+anrig.glb
+ansoldier.glb
+bullet.glb
+fsb.glb
+m4.glb
+m40.glb
+m4b.glb
+m67.glb
+mixamo.glb
+rus.glb
+swat.glb
+swat Object_7 GLTF_created_0 OBJECT  ['ARMATURE'] 2685 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['boots']
+swat Object_9 GLTF_created_0 OBJECT  ['ARMATURE'] 2685 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['boots']
+swat Object_11 GLTF_created_0 OBJECT  ['ARMATURE'] 9328 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['helmet']
+swat Object_13 GLTF_created_0 OBJECT  ['ARMATURE'] 1618 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['face']
+swat Object_15 GLTF_created_0 OBJECT  ['ARMATURE'] 1076 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['eyes']
+swat Object_17 GLTF_created_0 OBJECT  ['ARMATURE'] 1146 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['lambert1.003']
+swat Object_19 GLTF_created_0 OBJECT  ['ARMATURE'] 1146 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['lambert1.003']
+swat Object_21 GLTF_created_0 OBJECT  ['ARMATURE'] 1144 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['lambert1.003']
+swat Object_23 GLTF_created_0 OBJECT  ['ARMATURE'] 1142 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['lambert1.003']
+swat Object_25 GLTF_created_0 OBJECT  ['ARMATURE'] 575 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['mask']
+swat Object_27 GLTF_created_0 OBJECT  ['ARMATURE'] 5521 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['night_vis_goggles']
+swat Object_29 GLTF_created_0 OBJECT  ['ARMATURE'] 2560 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['pouch']
+swat Object_31 GLTF_created_0 OBJECT  ['ARMATURE'] 2560 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['pouch']
+swat Object_33 GLTF_created_0 OBJECT  ['ARMATURE'] 2560 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['pouch']
+swat Object_35 GLTF_created_0 OBJECT  ['ARMATURE'] 2560 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['pouch']
+swat Object_37 GLTF_created_0 OBJECT  ['ARMATURE'] 155 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_39 GLTF_created_0 OBJECT  ['ARMATURE'] 33 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_41 GLTF_created_0 OBJECT  ['ARMATURE'] 171 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_43 GLTF_created_0 OBJECT  ['ARMATURE'] 301 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_45 GLTF_created_0 OBJECT  ['ARMATURE'] 110 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_47 GLTF_created_0 OBJECT  ['ARMATURE'] 188 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_49 GLTF_created_0 OBJECT  ['ARMATURE'] 154 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_51 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_53 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_55 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_57 GLTF_created_0 OBJECT  ['ARMATURE'] 588 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_59 GLTF_created_0 OBJECT  ['ARMATURE'] 4344 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_61 GLTF_created_0 OBJECT  ['ARMATURE'] 156 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_63 GLTF_created_0 OBJECT  ['ARMATURE'] 163 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_65 GLTF_created_0 OBJECT  ['ARMATURE'] 99 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_67 GLTF_created_0 OBJECT  ['ARMATURE'] 99 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_69 GLTF_created_0 OBJECT  ['ARMATURE'] 80 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_71 GLTF_created_0 OBJECT  ['ARMATURE'] 209 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['gloves']
+swat Object_73 GLTF_created_0 OBJECT  ['ARMATURE'] 209 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['gloves']
+swat Object_75 GLTF_created_0 OBJECT  ['ARMATURE'] 389 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+swat Object_142 part_2_low_101 OBJECT  [] 10815 [] ['lambert1.003']
+swat Object_143 part_2_low_101 OBJECT  [] 8356 [] ['material']
+swat Object_144 part_2_low_101 OBJECT  [] 3410 [] ['material_11']
+swat Object_145 part_2_low_101 OBJECT  [] 27525 [] ['material_12']
+swat Object_146 part_2_low_101 OBJECT  [] 6763 [] ['material_13']
+swat Object_148 Circle_102 OBJECT  [] 56 [] ['patch']
+swat Object_150 Plane_103 OBJECT  [] 57 [] ['patch']
+swat Icosphere  OBJECT  [] 42 [] []
+swat {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_Animation': (187, 66, 4, 4), 'pose1': (66, 4, 4)}
+fsb Object_7 GLTF_created_0 OBJECT  ['ARMATURE'] 2685 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['boots']
+fsb Object_9 GLTF_created_0 OBJECT  ['ARMATURE'] 2685 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['boots']
+fsb Object_11 GLTF_created_0 OBJECT  ['ARMATURE'] 9328 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['helmet']
+fsb Object_13 GLTF_created_0 OBJECT  ['ARMATURE'] 1618 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['face']
+fsb Object_15 GLTF_created_0 OBJECT  ['ARMATURE'] 1076 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['eyes']
+fsb Object_17 GLTF_created_0 OBJECT  ['ARMATURE'] 575 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['mask']
+fsb Object_19 GLTF_created_0 OBJECT  ['ARMATURE'] 5521 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['night_vis_goggles']
+fsb Object_21 GLTF_created_0 OBJECT  ['ARMATURE'] 155 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_23 GLTF_created_0 OBJECT  ['ARMATURE'] 33 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_25 GLTF_created_0 OBJECT  ['ARMATURE'] 171 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_27 GLTF_created_0 OBJECT  ['ARMATURE'] 301 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_29 GLTF_created_0 OBJECT  ['ARMATURE'] 110 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_31 GLTF_created_0 OBJECT  ['ARMATURE'] 188 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_33 GLTF_created_0 OBJECT  ['ARMATURE'] 154 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_35 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_37 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_39 GLTF_created_0 OBJECT  ['ARMATURE'] 219 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_41 GLTF_created_0 OBJECT  ['ARMATURE'] 588 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_43 GLTF_created_0 OBJECT  ['ARMATURE'] 4344 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_45 GLTF_created_0 OBJECT  ['ARMATURE'] 156 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_47 GLTF_created_0 OBJECT  ['ARMATURE'] 163 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_49 GLTF_created_0 OBJECT  ['ARMATURE'] 99 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_51 GLTF_created_0 OBJECT  ['ARMATURE'] 99 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_53 GLTF_created_0 OBJECT  ['ARMATURE'] 80 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_55 GLTF_created_0 OBJECT  ['ARMATURE'] 209 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['gloves']
+fsb Object_57 GLTF_created_0 OBJECT  ['ARMATURE'] 209 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['gloves']
+fsb Object_59 GLTF_created_0 OBJECT  ['ARMATURE'] 389 ['GLTF_created_0_rootJoint', 'mixamorig:Hips_64', 'mixamorig:Spine_53'] ['uniform']
+fsb Object_126 pouch_93 OBJECT  [] 2560 [] ['pouch.002']
+fsb Object_128 pouch.001_94 OBJECT  [] 2559 [] ['pouch.002']
+fsb Object_130 pouch.002_95 OBJECT  [] 2560 [] ['pouch.002']
+fsb Object_132 pouch.003_96 OBJECT  [] 2559 [] ['pouch.002']
+fsb Object_134 Gun_99 OBJECT  [] 38274 [] ['Krinkov']
+fsb Object_135 Gun_99 OBJECT  [] 91 [] ['Null.001']
+fsb Object_137 Magazine_97 OBJECT  [] 4950 [] ['Magazine']
+fsb Object_139 Stock_98 OBJECT  [] 8408 [] ['Krinkov']
+fsb Object_141 Magazine.001_100 OBJECT  [] 3739 [] ['Magazine']
+fsb Object_143 Magazine.002_101 OBJECT  [] 3739 [] ['Magazine']
+fsb Object_145 Magazine.003_102 OBJECT  [] 3739 [] ['Magazine']
+fsb Object_147 Magazine.004_103 OBJECT  [] 3739 [] ['Magazine']
+fsb Object_149 Plane_104 OBJECT  [] 35 [] ['fsb_patch']
+fsb Object_151 Plane.001_105 OBJECT  [] 29 [] ['fsb_patch']
+fsb Icosphere  OBJECT  [] 42 [] []
+fsb {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_Animation': (187, 66, 4, 4), 'pose1': (66, 4, 4)}
+an6 {'names': (64,), 'parent': (64,), 'world': (4, 4), 'rest': (64, 4, 4), 'act_Idle_100': (60, 64, 4, 4), 'act_Idle_50': (40, 64, 4, 4), 'act_Run_100': (22, 64, 4, 4), 'act_Run_50': (25, 64, 4, 4), 'act_Walk_100': (34, 64, 4, 4), 'act_Walk_50': (25, 64, 4, 4)}
+an3 {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_Armature_Attack': (89, 66, 4, 4), 'act_Armature_Idle': (61, 66, 4, 4), 'act_Armature_Run': (23, 66, 4, 4)}
+ancrouch {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_Scene': (61, 66, 4, 4)}
+anfly {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_Animation': (516, 66, 4, 4)}
+anrig {'names': (66,), 'parent': (66,), 'world': (4, 4), 'rest': (66, 4, 4), 'act_mixamo.com': (276, 66, 4, 4)}
+mixamo {'names': (49,), 'parent': (49,), 'world': (4, 4), 'rest': (49, 4, 4), 'act_Idle': (48, 49, 4, 4), 'act_Run': (17, 49, 4, 4), 'act_TPose': (1, 49, 4, 4), 'act_Walk': (25, 49, 4, 4)}
+total 4612
+drwxr-xr-x 2 runner runner   4096 Dec 22 16:17 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 16:17 ..
+-rw-r--r-- 1 runner runner  42885 Dec 22 16:17 09_01.bvh.gz
+-rw-r--r-- 1 runner runner 522832 Dec 22 16:17 105_16.bvh.gz
+-rw-r--r-- 1 runner runner 429666 Dec 22 16:17 111_03.bvh.gz
+-rw-r--r-- 1 runner runner 564648 Dec 22 16:17 111_33.bvh.gz
+-rw-r--r-- 1 runner runner 304540 Dec 22 16:17 113_24.bvh.gz
+-rw-r--r-- 1 runner runner 107442 Dec 22 16:17 127_05.bvh.gz
+-rw-r--r-- 1 runner runner  50460 Dec 22 16:17 127_06.bvh.gz
+-rw-r--r-- 1 runner runner  99919 Dec 22 16:17 127_23.bvh.gz
+-rw-r--r-- 1 runner runner  97509 Dec 22 16:17 127_24.bvh.gz
+-rw-r--r-- 1 runner runner  61401 Dec 22 16:17 127_29.bvh.gz
+-rw-r--r-- 1 runner runner 122407 Dec 22 16:17 128_10.bvh.gz
+-rw-r--r-- 1 runner runner 357183 Dec 22 16:17 136_10.bvh.gz
+-rw-r--r-- 1 runner runner 142278 Dec 22 16:17 139_05.bvh.gz
+-rw-r--r-- 1 runner runner 277846 Dec 22 16:17 139_09.bvh.gz
+-rw-r--r-- 1 runner runner 193932 Dec 22 16:17 139_10.bvh.gz
+-rw-r--r-- 1 runner runner  90124 Dec 22 16:17 139_11.bvh.gz
+-rw-r--r-- 1 runner runner 192692 Dec 22 16:17 141_11.bvh.gz
+-rw-r--r-- 1 runner runner  30338 Dec 22 16:17 143_01.bvh.gz
+-rw-r--r-- 1 runner runner  59801 Dec 22 16:17 143_02.bvh.gz
+-rw-r--r-- 1 runner runner  66330 Dec 22 16:17 143_03.bvh.gz
+-rw-r--r-- 1 runner runner  46703 Dec 22 16:17 16_35.bvh.gz
+-rw-r--r-- 1 runner runner  74610 Dec 22 16:17 16_57.bvh.gz
+-rw-r--r-- 1 runner runner 277845 Dec 22 16:17 77_09.bvh.gz
+-rw-r--r-- 1 runner runner 193931 Dec 22 16:17 77_10.bvh.gz
+-rw-r--r-- 1 runner runner 147932 Dec 22 16:17 79_96.bvh.gz
+-rw-r--r-- 1 runner runner 105434 Dec 22 16:17 90_18.bvh.gz
