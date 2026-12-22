@@ -2,17 +2,36 @@ name: soldat-film
 on:
   push:
     branches: [soldat-film]
-    paths: ['film/probe.sh']
+    paths: ['film/run.json']
 permissions:
   contents: write
 jobs:
-  probe:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    outputs: { jobs: "${{ steps.p.outputs.jobs }}" }
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/cache@v4
-        with: { path: ~/assets, key: "assets-${{ github.run_id }}", restore-keys: assets- }
-      - run: timeout 3000 bash film/probe.sh > /tmp/log.txt 2>&1 || true
+      - id: p
+        run: echo "jobs=$(python3 -c "import json;print(json.dumps(json.load(open('film/run.json'))))")" >> $GITHUB_OUTPUT
+  work:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: { job: "${{ fromJson(needs.plan.outputs.jobs) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - id: am
+        uses: actions/cache@v4
+        with: { path: ~/assets, key: "${{ matrix.job.cache || 'models-v1' }}", restore-keys: "${{ matrix.job.cache || 'models-v1' }}" }
+      - run: |
+          pip -q install bpy==5.3.1 numpy scipy pillow 2>&1 | tail -1
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libegl1 libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 >/dev/null 2>&1
+      - env: { ARGS: "${{ matrix.job.args }}" }
+        run: mkdir -p /tmp/pub ~/assets; (timeout 19000 bash film/${{ matrix.job.script }} $ARGS) > /tmp/log.txt 2>&1 || echo "EXIT $?" >> /tmp/log.txt
       - if: always()
-        run: bash film/push.sh probe
+        run: bash film/push.sh "${{ matrix.job.name }}"
