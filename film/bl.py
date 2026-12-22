@@ -202,8 +202,8 @@ def volume(seq,M,idx,dens,col=(.5,.45,.4),em=0,emcol=None,aniso=.35,name='vol',a
     if not fs: return None
     v=bpy.data.volumes.new(name); o=link(bpy.data.objects.new(name,v)); m,t=nt(name); t.nodes.clear(); ou=N(t,'ShaderNodeOutputMaterial'); p=N(t,'ShaderNodeVolumePrincipled'); t.links.new(p.outputs[0],ou.inputs['Volume']); p.inputs['Density'].default_value=dens; p.inputs['Color'].default_value=(*col,1); p.inputs['Anisotropy'].default_value=aniso
     if em:
-        a=N(t,'ShaderNodeAttribute',_attribute_name='flames'); r=N(t,'ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.0; e[0].color=(0,0,0,1); e[1].position=1; e[1].color=(1,.62,.26,1)
-        for pos,c in((.12,(.02,.002,0,1)),(.35,(.55,.075,.008,1)),(.65,(1,.27,.045,1))): q=e.new(pos); q.color=c
+        a=N(t,'ShaderNodeAttribute',_attribute_name='flames'); r=N(t,'ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.0; e[0].color=(0,0,0,1); e[1].position=1; e[1].color=(1,.50,.16,1)
+        for pos,c in((.12,(.02,.002,0,1)),(.35,(.50,.06,.006,1)),(.65,(1,.22,.03,1))): q=e.new(pos); q.color=c
         t.links.new(a.outputs['Fac'],r.inputs[0]); t.links.new(r.outputs[0],p.inputs['Emission Color']); t.links.new(mth(t,'MULTIPLY',mth(t,'POWER',a.outputs['Fac'],1.4),em),p.inputs['Emission Strength'])
     v.materials.append(m); v.render.space='WORLD'; VOL.append((o,fs,M,idx)); return o
 def upd(f):
@@ -215,7 +215,7 @@ def T(x,y,z,s=1,rz=0,pre=None):
     m=Matrix.Translation((x,y,z))@Matrix.Rotation(math.radians(rz),4,'Z')@Matrix.Scale(s,4); return np.array(m@pre if pre else m)
 def expl(loc,size,f0,rate=1.6,dens=.9,em=55,rz=0,col=(.22,.19,.165),start=2,end=199,light=None):
     """EmberGen ground explosion; size = metres per 100 voxels"""
-    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*3.2/max(s*20,.3)*.35,col,em*.085/max(s*20,.3)*.35,name='expl')
+    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*5.2/max(s*20,.3)*.35,col,em*.024/max(s*20,.3)*.35,name='expl')
     if light:
         l=bpy.data.lights.new('el','POINT'); l.color=(1,.5,.18); light=light*.16; l.shadow_soft_size=1.2*size/5; o=link(bpy.data.objects.new('el',l)); o.location=(loc[0],loc[1],loc[2]+size*.55); LG.append((l,lambda f,f0=f0:light*(0 if f<f0 else math.exp(-max(0,f-f0-3)/9.)*min(1,(f-f0+1)/2))))
 LG=[]
