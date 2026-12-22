@@ -1,0 +1,7 @@
+[ WARN:0@0.493] global loadsave.cpp:1108 imwrite_ Unsupported depth image for selected encoder is fallbacked to CV_8U.
+aristea_wreck_puresky (2048, 4096, 3) max 164.33333 nan 0 sun az(blender) -45.4 el 47.2
+belfast_sunset_puresky (2048, 4096, 3) max 30.333334 nan 0 sun az(blender) -37.7 el 2.1
+industrial_sunset_puresky (2048, 4096, 3) max 493.33334 nan 0 sun az(blender) -36.4 el 4.0
+kloofendal_48d_partly_cloudy_puresky (2048, 4096, 3) max 73898.664 nan 0 sun az(blender) -34.2 el 47.9
+kloppenheim_02_puresky (2048, 4096, 3) max 90624.0 nan 0 sun az(blender) -35.6 el 17.1
+kloppenheim_06_puresky (2048, 4096, 3) max 41.833332 nan 0 sun az(blender) -40.3 el 4.7
