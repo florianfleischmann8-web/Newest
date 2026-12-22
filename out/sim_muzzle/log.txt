@@ -1,0 +1,21 @@
+4
+/home/runner/assets/muzzle 50 frames 42 MB
+total 42092
+drwxr-xr-x 2 runner runner    4096 Dec 22 16:34 .
+drwxr-xr-x 3 runner runner    4096 Dec 22 16:34 ..
+-rw-r--r-- 1 runner runner    1185 Dec 22 16:34 f_0000.vdb
+-rw-r--r-- 1 runner runner  340272 Dec 22 16:34 f_0001.vdb
+50
+f_0001.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [79.5, -0.5, -0.5] [143.5, 127.5, 127.5]
+  big (Vector((111.5, 63.5, 63.5)), 120.797350964332)
+f_0003.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [55.5, -0.5, -0.5] [151.5, 127.5, 127.5]
+f_0006.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [47.5, -0.5, -0.5] [167.5, 127.5, 127.5]
+f_0011.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, -0.5, -0.5] [183.5, 127.5, 127.5]
+f_0020.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [31.5, -0.5, -0.5] [191.5, 127.5, 127.5]
+f_0035.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [31.5, -0.5, -0.5] [191.5, 127.5, 127.5]
