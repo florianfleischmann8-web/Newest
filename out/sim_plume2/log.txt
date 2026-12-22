@@ -1,0 +1,21 @@
+4
+/home/runner/assets/plume 120 frames 103 MB
+total 101716
+drwxr-xr-x 2 runner runner   4096 Dec 22 18:00 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 18:00 ..
+-rw-r--r-- 1 runner runner 736562 Dec 22 18:00 f_0000.vdb
+-rw-r--r-- 1 runner runner 739112 Dec 22 18:00 f_0001.vdb
+120
+f_0002.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [247.5, 103.5, 111.5]
+  big (Vector((147.5, 71.5, 55.5)), 128.06248474865697)
+f_0007.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [255.5, 103.5, 111.5]
+f_0014.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [255.5, 111.5, 111.5]
+f_0026.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [255.5, 111.5, 111.5]
+f_0048.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [255.5, 111.5, 111.5]
+f_0084.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [39.5, 31.5, -0.5] [255.5, 111.5, 111.5]
