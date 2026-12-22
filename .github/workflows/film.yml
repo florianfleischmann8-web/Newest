@@ -28,6 +28,21 @@ jobs:
       - id: am
         uses: actions/cache@v4
         with: { path: ~/assets, key: "${{ matrix.job.cache || 'models-v1' }}", restore-keys: "${{ matrix.job.cache || 'models-v1' }}" }
+      - if: matrix.job.render
+        uses: actions/cache/restore@v4
+        with: { path: ~/assets, key: "vdb-ground-v1", restore-keys: "vdb-ground-v1" }
+      - if: matrix.job.render
+        uses: actions/cache/restore@v4
+        with: { path: ~/assets, key: "sim-dust-v1", restore-keys: "sim-dust-v1" }
+      - if: matrix.job.render
+        uses: actions/cache/restore@v4
+        with: { path: ~/assets, key: "sim-puff-v1", restore-keys: "sim-puff-v1" }
+      - if: matrix.job.render
+        uses: actions/cache/restore@v4
+        with: { path: ~/assets, key: "sim-plume-v1", restore-keys: "sim-plume-v1" }
+      - if: matrix.job.render
+        uses: actions/cache/restore@v4
+        with: { path: ~/assets, key: "sim-muzzle-v1", restore-keys: "sim-muzzle-v1" }
       - run: |
           pip -q install bpy==5.3.1 numpy scipy pillow 2>&1 | tail -1
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libegl1 libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 >/dev/null 2>&1
