@@ -6,7 +6,7 @@ SH=dict(s1=108,s2=80,s3=48,s4=96,s5=60,s5b=64,s6=72,s7=60,s8=84,s9=60,s10=48,s11
 ORD=['s1','s2','s3','s4','s5','s5b','s6','s7','s8','s9','s10','s11','s12']
 def env(F,tb=None,rocks=5200,sky=1.0,sun=5.2,hrng=None):
     M,h=base(rocks=rocks); H=House(M); H.key(F,[tb(f) for f in F] if tb else [-1]*len(F)); world('kloppenheim_06_puresky',ROT,sky,(sun,SUNC,SUN)); return h,H
-ROT=212
+ROT=83
 def bgsmoke(k=1.):
     plume((-13,-52,0),1.15,1.0*k,20,0,.5); plume((19,-62,0),1.5,1.0*k,-10,60,.45); plume((9.5,-31,0),.42,.8*k,30,30,.6)
 def house_dust(f0,rate=1.,start=0,k=1.):
