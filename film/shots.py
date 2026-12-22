@@ -22,7 +22,7 @@ def tank(F,P,yaw=90,rec=None,dust=.35):
         q=link(o.copy()); O.append(q)
         for sl in q.material_slots: dustify(sl.material,dust)
         MM=[]
-        for i,f in enumerate(F): r=rec[i] if rec is not None else (0,0); j=noise.noise((f*.23,1,1))*.35; MM.append(np.array(Matrix.Translation(P[i])@Matrix.Rotation(math.radians(yaw),4,'Z')@Matrix.Translation((r[0],0,0))@Matrix.Rotation(math.radians(r[1]+j),4,'Y')@o.matrix_world))
+        for i,f in enumerate(F): r=rec[i] if rec is not None else (0,0); j=noise.noise((f*.23,1,1))*.35; MM.append(np.array(Matrix.Translation(P[i])@Matrix.Rotation(math.radians(yaw),4,'Z')@Matrix.Translation((r[0],0,0))@Matrix.Rotation(math.radians(r[1]+j),4,'Y')@o.matrix_basis))
         keyM(q,F,MM)
     return O
 def heli(F,P,yaw,pitch=6,bank=0):
@@ -191,7 +191,7 @@ def s7(F):
     e=ss(0,60,u); K=lambda f:.010+.055*math.exp(-max(0,f-f0)/4)*(f>=f0)+.03*math.exp(-max(0,f-33)/4)*(f>=33); PC=np.stack([-1.75+.25*e,1.55-.25*e,1.20-.28*e],1)+shake(F,K,3.4,15); L=np.stack([-.02+0*e,.34+0*e,1.10-.24*ss(14,30,u)],1)+shake(F,K,3.6,16); camera(F,PC,L,36,np.linalg.norm(PC-np.array([0,.45,1.15]),axis=1),2.2)
 def gren(F,X,extra=None):
     for o in LIB['m67']:
-        q=link(o.copy()); MM=X@np.array(o.matrix_world); keyM(q,F,MM,np.ones(len(F)))
+        q=link(o.copy()); MM=X@np.array(o.matrix_basis); keyM(q,F,MM,np.ones(len(F)))
         for sl in q.material_slots: dustify(sl.material,.22)
 def ring(F,P):
     me=bpy.data.meshes.new('ring'); import bmesh; V=[];Q=[];R=.0135;r=.0009

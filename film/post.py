@@ -2,9 +2,11 @@ import sys,os,glob,numpy as np,cv2
 def readexr(f):
     import OpenEXR
     with OpenEXR.File(f,separate_channels=True) as x:
-        ch=x.channels(); k=list(ch); g=lambda s:next(ch[c].pixels for c in k if c.endswith(s))
-        cb=[c for c in k if '.Combined.' in c or c.endswith('Combined.R') or c.endswith('Combined.G') or c.endswith('Combined.B')] or k
-        pre=[c for c in cb if c.endswith('.R') or c=='R'][0][:-1]; rgb=np.stack([ch[pre+q].pixels for q in 'RGB'],-1).astype(np.float32); mz=[c for c in k if 'Mist' in c]; mist=ch[mz[0]].pixels.astype(np.float32) if mz else np.zeros(rgb.shape[:2],np.float32)
+        ch={}
+        for i,pt in enumerate(x.parts):
+            for k,v in pt.channels.items(): ch[(pt.header.get('name') or '')+'|'+k]=v.pixels
+        if os.environ.get('EXRDBG'): print(list(ch))
+        k=[c for c in ch if 'Combined' in c]; rgb=np.stack([ch[next(c for c in k if c.endswith(q))] for q in 'RGB'],-1).astype(np.float32); mz=[c for c in ch if 'Mist' in c]; mist=ch[mz[0]].astype(np.float32) if mz else np.zeros(rgb.shape[:2],np.float32)
     return rgb,mist
 LOOK=dict(s1=(.95,.0050),s2=(1.0,.0055),s3=(.95,.005),s4=(1.,.0045),s5=(1.,.004),s5b=(1.05,.0045),s6=(1.1,.004),s7=(1.,.0045),s8=(1.1,.0045),s9=(1.,.0045),s10=(1.15,.004),s11=(.95,.0045),s12=(1.,.0055))
 def aces(x): return np.clip(x*(2.51*x+.03)/(x*(2.43*x+.59)+.14),0,1)

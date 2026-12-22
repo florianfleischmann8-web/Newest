@@ -152,7 +152,7 @@ def armrest(arm):
 def char(lib,clip,F,off=None,yaw=0,dust=.45,weapon='m4',hide=()):
     """clip arrays index 0 = frame 1. F: list of frames to key"""
     global CL
-    CL=CL or Clips(); src=LIB[lib]; arm0=next(o for o in src if o.type=='ARMATURE'); arm=arm0.copy(); arm.data=arm0.data; link(arm); arm.matrix_world=arm0.matrix_world.copy(); ms=[]
+    CL=CL or Clips(); src=LIB[lib]; arm0=next(o for o in src if o.type=='ARMATURE'); arm=arm0.copy(); arm.data=arm0.data; link(arm); arm.matrix_basis=arm0.matrix_basis.copy(); ms=[]
     for o in src:
         if o.type!='MESH' or '_x_' in o.name: continue
         if any(h in o.name for h in hide): continue
@@ -164,7 +164,7 @@ def char(lib,clip,F,off=None,yaw=0,dust=.45,weapon='m4',hide=()):
     B=CL.z[clip+'_B']; n=len(B); ix=np.clip(np.array(F)-1,0,n-1); G=np.zeros((len(F),B.shape[1],4,4)); G[:,:,:3]=B[ix]; G[:,:,3,3]=1
     T=np.eye(4)
     if off is not None: T[:3,3]=off
-    G=T@G; sc=np.linalg.norm(np.array(arm0.matrix_world)[:3,0]); G[:,:,:3,:3]*=sc; W=np.array(arm0.matrix_world); L=np.linalg.inv(W)@G; ni={n:i for i,n in enumerate(CL.names)}
+    G=T@G; sc=np.linalg.norm(np.array(arm0.matrix_basis)[:3,0]); G[:,:,:3,:3]*=sc; W=np.array(arm0.matrix_basis); L=np.linalg.inv(W)@G; ni={n:i for i,n in enumerate(CL.names)}
     for pb in arm.pose.bones:
         i=ni[pb.name]; r=np.array(pb.bone.matrix_local)
         if pb.parent: p=ni[pb.parent.name]; pr=np.array(pb.parent.bone.matrix_local); loc=np.linalg.inv(L[:,p])@L[:,i]; basis=np.linalg.inv(np.linalg.inv(pr)@r)@loc
@@ -190,7 +190,7 @@ def static(n,loc,rz=0,s=1,tilt=(0,0),dust=.5):
     L=[]
     for o in LIB[n]:
         if o.type!='MESH': continue
-        q=o.copy(); link(q); q.matrix_world=Matrix.Translation(loc)@Euler3(tilt[0],tilt[1],rz)@Matrix.Scale(s,4)@o.matrix_world; L.append(q)
+        q=o.copy(); link(q); q.matrix_world=Matrix.Translation(loc)@Euler3(tilt[0],tilt[1],rz)@Matrix.Scale(s,4)@o.matrix_basis; L.append(q)
         for sl in q.material_slots: dustify(sl.material,dust)
     return L
 def Euler3(x,y,z): return Matrix.Rotation(math.radians(z),4,'Z')@Matrix.Rotation(math.radians(y),4,'Y')@Matrix.Rotation(math.radians(x),4,'X')
