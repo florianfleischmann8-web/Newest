@@ -1,1 +1,1 @@
-[{"name":"prep","script":"prep.sh","args":"","cache":"lib-v1"},{"name":"vdb2","script":"vdb2.sh","args":"","cache":"vdb-dust-v1"}]
+[{"name":"sim_dust","script":"simjob.sh","args":"dust","cache":"sim-dust-v1"},{"name":"sim_puff","script":"simjob.sh","args":"puff","cache":"sim-puff-v1"},{"name":"sim_plume","script":"simjob.sh","args":"plume","cache":"sim-plume-v1"},{"name":"sim_muzzle","script":"simjob.sh","args":"muzzle","cache":"sim-muzzle-v1"}]
