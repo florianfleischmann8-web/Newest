@@ -1,0 +1,23 @@
+4
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+/home/runner/assets/puff 60 frames 4 MB
+total 4584
+drwxr-xr-x 2 runner runner   4096 Dec 22 16:33 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 16:33 ..
+-rw-r--r-- 1 runner runner   1185 Dec 22 16:33 f_0000.vdb
+-rw-r--r-- 1 runner runner  19559 Dec 22 16:33 f_0001.vdb
+60
+f_0001.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [55.5, -0.5, 55.5] [87.5, 23.5, 87.5]
+  big (Vector((71.5, 31.5, 75.5)), 48.82622246293481)
+f_0003.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [55.5, -0.5, 55.5] [87.5, 31.5, 87.5]
+f_0007.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [55.5, -0.5, 55.5] [87.5, 47.5, 95.5]
+f_0013.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [47.5, -0.5, 47.5] [87.5, 55.5, 95.5]
+f_0024.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [47.5, -0.5, 47.5] [95.5, 63.5, 103.5]
+f_0042.vdb [('density', 'FLOAT'), ('flames', 'FLOAT')]
+  bbox [47.5, -0.5, 39.5] [95.5, 63.5, 103.5]
