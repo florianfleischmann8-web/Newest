@@ -1,0 +1,22 @@
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+cc1plus: warning: ‘-mavx10.1’ is aliased to 512 bit since GCC14.3 and GCC15.1 while ‘-mavx10.1-256’ and ‘-mavx10.1-512’ will be deprecated in GCC 16 due to all machines 512 bit vector size supported
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:04.947  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 5 s objs 5666
+s5b 28 39.0 s
+s5b 45 52.1 s
+00:05.063  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 5 s objs 5760
+s8 30 39.7 s
+s8 50 47.3 s
+s8 74 53.3 s
