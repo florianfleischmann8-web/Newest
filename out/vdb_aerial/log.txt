@@ -1,0 +1,11 @@
+/dev/root       145G   61G   85G  42% /
+aerial -> 
+ls: cannot access 'aerial.zip': No such file or directory
+aerial.zip: cannot open `aerial.zip' (No such file or directory)
+unzip:  cannot find or open aerial.zip, aerial.zip.zip or aerial.zip.ZIP.
+unzip:  cannot find or open aerial.zip, aerial.zip.zip or aerial.zip.ZIP.
+rm: cannot remove 'aerial.zip': No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'openvdb'
+EXIT 1
