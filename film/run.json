@@ -1,1 +1,1 @@
-[{"name": "sim_dust", "script": "simjob.sh", "args": "dust", "cache": "sim-dust-v2"}, {"name": "sim_puff", "script": "simjob.sh", "args": "puff", "cache": "sim-puff-v2"}]
+[{"name": "sim_puff", "script": "simjob.sh", "args": "puff", "cache": "sim-puff-v3"}, {"name": "hdr", "script": "hdr.sh", "args": "", "cache": "lib-v1"}]

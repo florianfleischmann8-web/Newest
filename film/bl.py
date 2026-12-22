@@ -84,8 +84,8 @@ def geomats(sf=0):
     M={}
     m,t=nt('plaster'); v=attr(t); a=pbr(t,'damaged_plaster',v,2.6); b=pbr(t,'rough_plaster_broken',v,2.3); c=pbr(t,'red_brick_plaster_patch_02',v,2.4)
     f=ramp(t,nz(t,v,.35),.44,.60); o=blendpbr(t,f,a,b); g=ramp(t,nz(t,v,.22,7),.56,.63); o=blendpbr(t,g,o,c)
-    st=ramp(t,nz(t,N_scale(t,v,(1.6,.18,1.6)),1.0,6),.42,.72); o['diff']=mixc(t,mth(t,'MULTIPLY',st,.62),o['diff'],mixc(t,1.0,o['diff'],(.33,.28,.23,1),'MULTIPLY'))
-    sp=N(t,'ShaderNodeSeparateXYZ'); t.links.new(v,sp.inputs[0]); low=mth(t,'SUBTRACT',1,ramp(t,mth(t,'ADD',sp.outputs[1],mth(t,'MULTIPLY',nz(t,v,.9),1.6)),.9,2.6)); o['diff']=mixc(t,mth(t,'MULTIPLY',low,.6),o['diff'],mixc(t,1.0,o['diff'],(.42,.35,.27,1),'MULTIPLY')); finish(t,o,.035,(.93,.86,.76)); M[1]=m
+    st=ramp(t,nz(t,N_scale(t,v,(1.6,1.6,.18)),1.0,6),.42,.72); o['diff']=mixc(t,mth(t,'MULTIPLY',st,.62),o['diff'],mixc(t,1.0,o['diff'],(.33,.28,.23,1),'MULTIPLY'))
+    sp=N(t,'ShaderNodeSeparateXYZ'); t.links.new(v,sp.inputs[0]); low=mth(t,'SUBTRACT',1,ramp(t,mth(t,'ADD',sp.outputs[2],mth(t,'MULTIPLY',nz(t,v,.9),1.6)),.9,2.6)); o['diff']=mixc(t,mth(t,'MULTIPLY',low,.6),o['diff'],mixc(t,1.0,o['diff'],(.42,.35,.27,1),'MULTIPLY')); finish(t,o,.035,(.93,.86,.76)); M[1]=m
     m,t=nt('conc'); v=attr(t); a=pbr(t,'rebar_reinforced_concrete',v,1.5); b=pbr(t,'broken_wall',v,1.7); o=blendpbr(t,ramp(t,nz(t,v,.5),.46,.56),a,b); finish(t,o,.05,(.86,.82,.77)); M[2]=m
     m,t=nt('inner'); v=attr(t); a=pbr(t,'painted_plaster_wall',v,2.2); b=pbr(t,'damaged_plaster',v,2.); o=blendpbr(t,ramp(t,nz(t,v,.5),.45,.6),a,b); finish(t,o,.02,(.72,.74,.66)); M[3]=m
     m,t=nt('wood'); p=t.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(.16,.125,.095,1); p.inputs['Roughness'].default_value=.75; M[4]=m
@@ -122,18 +122,18 @@ def readgeo(n):
 S2B=np.array([[-1,0,0],[0,0,1],[0,1,0]],float) # sim -> blender (building at offset)
 HOFF=np.array([0,-35.,0.])
 def ruins(M):
-    V,U,F,m,_=readgeo('ruins'); o=meshobj('ruins',V@S2B.T,F[:, [0,1,2,3]],[M[1],M[2],M[3],M[4]],np.clip(m-1,0,3),rest=U); link(o)
+    V,U,F,m,_=readgeo('ruins'); o=meshobj('ruins',V@S2B.T,F,[M[1],M[2],M[3],M[4]],np.clip(m-1,0,3),rest=U@S2B.T); link(o)
 class House:
     def __init__(s,M):
         V,U,F,m,S=readgeo('house'); S=S.reshape(-1,2); s.n=len(S); s.ob=[]; ends=np.vstack([S[1:],[len(V),len(F)]])
         d=np.cumsum(np.load(DATA+'rigid.npz')['d'].astype(np.int32),axis=0).astype(np.int16).astype(np.float32); s.nf=len(d); assert d.shape[1]==s.n; d[...,:3]/=800; d[...,3:]/=32767; s.R=d
         for i in range(s.n):
-            a,b=S[i],ends[i]; f=F[a[1]:b[1]].copy(); f[f>=0]-=a[0]; o=meshobj(f'c{i}',V[a[0]:b[0]],f,[M[1],M[2],M[3],M[4]],np.clip(m[a[1]:b[1]]-1,0,3),rest=U[a[0]:b[0]]); link(o); s.ob.append(o)
+            a,b=S[i],ends[i]; f=F[a[1]:b[1]].copy(); f[f>=0]-=a[0]; o=meshobj(f'c{i}',V[a[0]:b[0]]@S2B.T,f,[M[1],M[2],M[3],M[4]],np.clip(m[a[1]:b[1]]-1,0,3),rest=U[a[0]:b[0]]@S2B.T); link(o); s.ob.append(o)
         q=s.R[:,:,3:7]; w,x,y,z=[q[...,k] for k in range(4)]
-        s.M=np.stack([1-2*(y*y+z*z),2*(x*y-w*z),2*(x*z+w*y),2*(x*y+w*z),1-2*(x*x+z*z),2*(y*z-w*x),2*(x*z-w*y),2*(y*z+w*x),1-2*(x*x+y*y)],-1).reshape(s.nf,s.n,3,3)
+        s.M=np.stack([1-2*(y*y+z*z),2*(x*y-w*z),2*(x*z+w*y),2*(x*y+w*z),1-2*(x*x+z*z),2*(y*z-w*x),2*(x*z-w*y),2*(y*z+w*x),1-2*(x*x+y*y)],-1).reshape(s.nf,s.n,3,3); R0=s.M[0].copy(); s.M=np.einsum('fnij,nkj->fnik',s.M,R0) # rotation relative to rest
     def at(s,tb): # tb seconds after blast -> (n,4,4)
         f=np.clip(tb*48,0,s.nf-1.001); i=int(f); u=f-i; P=s.R[i,:,:3]*(1-u)+s.R[i+1,:,:3]*u; R=s.M[i]*(1-u)+s.M[i+1]*u; a,_,b=np.linalg.svd(R); R=a@b
-        M=np.zeros((s.n,4,4)); M[:,:3,:3]=S2B@R; M[:,:3,3]=P@S2B.T+HOFF; M[:,3,3]=1; return M
+        M=np.zeros((s.n,4,4)); M[:,:3,:3]=S2B@R@S2B.T; M[:,:3,3]=P@S2B.T+HOFF; M[:,3,3]=1; return M
     def key(s,F,tbs):
         if all(t<=0 for t in tbs):
             M=s.at(0)
@@ -213,14 +213,14 @@ def T(x,y,z,s=1,rz=0,pre=None):
     m=Matrix.Translation((x,y,z))@Matrix.Rotation(math.radians(rz),4,'Z')@Matrix.Scale(s,4); return np.array(m@pre if pre else m)
 def expl(loc,size,f0,rate=1.6,dens=.9,em=55,rz=0,col=(.22,.19,.165),start=2,end=199,light=None):
     """EmberGen ground explosion; size = metres per 100 voxels"""
-    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*3.2/max(s*20,.3)*.35,col,em/max(s*20,.3)*.35,name='expl')
+    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*3.2/max(s*20,.3)*.35,col,em*.17/max(s*20,.3)*.35,name='expl')
     if light:
-        l=bpy.data.lights.new('el','POINT'); l.color=(1,.5,.18); l.shadow_soft_size=1.2*size/5; o=link(bpy.data.objects.new('el',l)); o.location=(loc[0],loc[1],loc[2]+size*.55); LG.append((l,lambda f,f0=f0:light*(0 if f<f0 else math.exp(-max(0,f-f0-3)/9.)*min(1,(f-f0+1)/2))))
+        l=bpy.data.lights.new('el','POINT'); l.color=(1,.5,.18); light=light*.30; l.shadow_soft_size=1.2*size/5; o=link(bpy.data.objects.new('el',l)); o.location=(loc[0],loc[1],loc[2]+size*.55); LG.append((l,lambda f,f0=f0:light*(0 if f<f0 else math.exp(-max(0,f-f0-3)/9.)*min(1,(f-f0+1)/2))))
 LG=[]
 def updl(f):
     for l,e in LG: l.energy=max(0,e(f)); 
 def puff(loc,f0,size=1.,dens=1.,rate=1.6,rz=0,col=(.52,.43,.33)):
-    s=.018*size; volume('puff',T(loc[0],loc[1],loc[2],s,rz,pre=Matrix.Translation((-72,-72,0))),lambda f:(f-f0)*rate if f>=f0 else None,dens*9/size,col,name='puff',aniso=.3)
+    s=.015*size; volume('puff',T(loc[0],loc[1],loc[2],s,rz,pre=Matrix.Translation((-88,-88,0))),lambda f:(f-f0)*rate if f>=f0 else None,dens*8/size,col,name='puff',aniso=.3)
 def plume(loc,size=1,dens=1,rz=0,ph=0,rate=1.,em=3.):
     s=.16*size; volume('plume',T(loc[0],loc[1],loc[2],s,rz,pre=Matrix.Translation((-61,-64,0))),lambda f:min(119,abs(((f*rate+ph)%238)-119)),dens*.75/size,(.10,.09,.085),em/size,name='plume')
 # ---------- debris
@@ -315,6 +315,6 @@ def setdress():
     static('t72wreck',(-5.9,-19.5,-.62),62,1,(0,0),.35)
     static('car3',(4.7,-13.2,.0),28,1,(0,3));static('car7',(-4.9,-7.2,0),104,1,(2,0));static('car1',(5.6,3.2,.0),78,1);static('car3',(-6.2,12.6,0),-70,1,(0,-3));static('car1',(3.7,-24,.0),-20,1)
     for i,(n,x,y,r,s) in enumerate([('heap1',-3.1,-1.6,20,.75),('heap2',6.9,-5.5,40,1.),('heap4',-7.3,1.2,10,1.1),('heap3',7.4,8.8,200,.9),('heap4',5.2,-26.9,80,1.2),('heap2',-6.6,-26.6,130,1.1),('heap1',2.9,.5,240,.6),('heap4',-7.6,22,0,1.1),('heap2',7.8,20,90,1),('heap3',-7.7,-13,30,.9)]): static(n,(x,y,-.06),r,s,dust=.35)
-    for x,y,r in((0,0,90),(-2.25,.18,84),(3.3,-3.0,65),(-4.1,8.2,100),(5.7,-9.4,20)): static('jersey',(x,y,0),r,.93,dust=.35)
+    for x,y,r in((0,0,270),(-2.25,.18,264),(3.3,-3.0,245),(-4.1,8.2,280),(5.7,-9.4,200)): static('jersey',(x,y,0),r,.93,dust=.35)
 def base(hero=False,house=True,rocks=5200):
     M=geomats(); ruins(M); h=ground(); scatter(h,rocks); setdress(); return M,h

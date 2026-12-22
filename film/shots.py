@@ -1,19 +1,19 @@
 from bl import *
 import bl
-SUN=np.array([-.80,-.42,.43]); SUNC=(1,.80,.58)
+SUN=np.array([-.46,-.70,.56]); SUNC=(1,.80,.58)
 WIN=np.array([-1.62,-30.5,8.0]) # sniper window
 SH=dict(s1=108,s2=80,s3=48,s4=96,s5=60,s5b=64,s6=72,s7=60,s8=84,s9=60,s10=48,s11=156,s12=96)
 ORD=['s1','s2','s3','s4','s5','s5b','s6','s7','s8','s9','s10','s11','s12']
 def env(F,tb=None,rocks=5200,sky=1.0,sun=5.2,hrng=None):
     M,h=base(rocks=rocks); H=House(M); H.key(F,[tb(f) for f in F] if tb else [-1]*len(F)); world('kloppenheim_06_puresky',ROT,sky,(sun,SUNC,SUN)); return h,H
-ROT=0
+ROT=212
 def bgsmoke(k=1.):
     plume((-13,-52,0),1.15,1.0*k,20,0,.5); plume((19,-62,0),1.5,1.0*k,-10,60,.45); plume((9.5,-31,0),.42,.8*k,30,30,.6)
 def house_dust(f0,rate=1.,start=0,k=1.):
     s=.16; X=np.eye(4); 
     # sim grid (x,z,y) voxel -> sim metres -> blender: X=-x, Y=z, Z=y
-    O=np.array([-20.8,0,-14.]); A_=np.eye(4); A_[:3,:3]=np.diag([-s,s,s]); A_[:3,3]=[-(O[0]+s/2),O[2]+s/2,s/2]; A_[:3,3]+=HOFF
-    volume('dust',A_,lambda f:start+(f-f0)*rate if f>=f0 else None,.62*k,(.60,.51,.41),name='hdust',aniso=.3)
+    O=np.array([-20.8,0,-14.]); A_=np.eye(4); A_[:3,:3]=np.diag([s,s,s]); A_[:3,3]=[-(O[0]+(260-.5)*s),O[2]+s/2,s/2]; A_[:3,3]+=HOFF
+    A_=np.array(A_); volume('dust',A_,lambda f:start+(f-f0)*rate if f>=f0 else None,.62*k,(.60,.51,.41),name='hdust',aniso=.3)
 def tank(F,P,yaw=90,rec=None,dust=.35):
     """abrams1: gun towards -x ; yaw 90 -> -y"""
     O=[]
@@ -129,8 +129,10 @@ def s4(F):
     for s in(46,72): # port smoke
         W=a[3][np.argmin(np.abs(u-s))]; p=W[:3,:3]@np.array([-.022,-.04,.02])+W[:3,3]; puff(p,s+3,.10,.5,.55,90,(.7,.68,.65))
     W0=a[3][0]; m=W0[:3,:3]@np.array([0,-.05,.02])+W0[:3,3]
-    if F[len(F)//2]<=39: e=ss(0,40,u); PC=np.stack([-1.55+.25*e,-1.55+.1*e,1.42-.04*e],1)+shake(F,lambda f:.012+.02*(f in(10,11,14,15,18,19)),3,7); L=np.tile(m+[.02,.12,.03],(len(F),1))+shake(F,.012,2.,8); camera(F,PC,L,46,np.linalg.norm(PC-(m+[0,.2,.08]),axis=1),2.0)
-    else: e=ss(40,96,u); W=np.array([w for w in a[3]]); t=np.einsum('nij,j->ni',W[:,:3,:3],np.array([-.01,.015,.012]))+W[:,:3,3]; t=t*.35+t.mean(0)*.65; PC=t+np.stack([-.36+.05*e,-.15+.10*e,.075-.02*e],1)+shake(F,.0012,1.,9); camera(F,PC,t+shake(F,.001,1.,10),62,.355-.03*e,5.6,clip=.005)
+    e=ss(0,40,u); PA=np.stack([-1.55+.25*e,-1.55+.1*e,1.42-.04*e],1)+shake(F,lambda f:.012+.02*(f in(10,11,14,15,18,19)),3,7); LA=np.tile(m+[.02,.12,.03],(len(F),1))+shake(F,.012,2.,8); fa=np.linalg.norm(PA-(m+[0,.2,.08]),axis=1)
+    e=ss(40,96,u); W=np.array([w for w in a[3]]); t=np.einsum('nij,j->ni',W[:,:3,:3],np.array([-.01,.0,.012]))+W[:,:3,3]; t=t*.35+t.mean(0)*.65; PB=t+np.stack([-.42+.05*e,-.20+.12*e,.10-.02*e],1)+shake(F,.0012,1.,9); LB=t+shake(F,.001,1.,10); fb=np.linalg.norm(PB-t,axis=1)-.02; A2=u<=40
+    camera(F,np.where(A2[:,None],PA,PB),np.where(A2[:,None],LA,LB),np.where(A2,46,58),np.where(A2,fa,fb),4.0,clip=.005)
+    l=bpy.data.lights.new('kick','AREA'); l.energy=1.6; l.size=.5; l.color=(1,.86,.7); o=link(bpy.data.objects.new('kick',l)); o.location=(-.9,.1,1.75); o.rotation_euler=Vector((-.9,.25,.6)).to_track_quat('Z','Y').to_euler()
 def s5(F):
     """bullet flight, slow motion"""
     h,H=cover_env(F,rocks=6500); char('swat','s4_h',F); char('fsb','s5_e',[1,60]); u=np.array(F,float); s=np.interp(u,[1,8,60],[0,1.1,17.2]); p0=np.array([-.05,-.05,1.262]); p1=np.array([-3.0,-18.8,1.30]); d=(p1-p0)/np.linalg.norm(p1-p0); P=p0+np.outer(s,d); proj=[o for o in LIB['bullet'] if o.name.startswith('proj')]
@@ -148,9 +150,9 @@ def s5(F):
 def trail(F,P,d,Q,st=1.):
     # refractive shock cones and wake rings
     import bmesh
-    m,t=nt('shock'); t.nodes.clear(); ou=N(t,'ShaderNodeOutputMaterial'); g=N(t,'ShaderNodeBsdfRefraction',Roughness=0.,IOR=1.018*st); tr=N(t,'ShaderNodeBsdfTransparent'); mx=N(t,'ShaderNodeMixShader'); lw=N(t,'ShaderNodeLayerWeight',Blend=.25); t.links.new(lw.outputs['Facing'],mx.inputs[0]); t.links.new(tr.outputs[0],mx.inputs[1]); t.links.new(g.outputs[0],mx.inputs[2]); t.links.new(mx.outputs[0],ou.inputs[0])
-    cone=[(.0225,.0004),(.006,.0105),(-.03,.026),(-.09,.050),(-.20,.092)]; tail=[(-.002,.0016),(-.02,.0042),(-.05,.0036),(-.09,.0062),(-.15,.0052),(-.24,.0085),(-.40,.007),(-.62,.011)]
-    for prof in(cone,tail,[(.001,.0045),(-.02,.013),(-.07,.029),(-.15,.052)]):
+    m,t=nt('shock'); t.nodes.clear(); ou=N(t,'ShaderNodeOutputMaterial'); g=N(t,'ShaderNodeBsdfRefraction',Roughness=0.,IOR=1.010*st); tr=N(t,'ShaderNodeBsdfTransparent'); mx=N(t,'ShaderNodeMixShader'); lw=N(t,'ShaderNodeLayerWeight',Blend=.25); t.links.new(lw.outputs['Facing'],mx.inputs[0]); t.links.new(tr.outputs[0],mx.inputs[1]); t.links.new(g.outputs[0],mx.inputs[2]); t.links.new(mx.outputs[0],ou.inputs[0])
+    cone=[(.0235,.0004),(.004,.012),(-.035,.0285),(-.10,.052),(-.22,.094)]; tail=[(-.002,.0016),(-.02,.0042),(-.05,.0036),(-.09,.0062),(-.15,.0052),(-.24,.0085),(-.40,.007),(-.62,.011)]
+    for prof in(cone,tail):
         prof=[(z,r) for z,r in prof]; zs=np.linspace(0,len(prof)-1,60); z=np.interp(zs,range(len(prof)),[q[0] for q in prof]); r=np.interp(zs,range(len(prof)),[q[1] for q in prof]); V=[];Fc=[]; k=48
         for i in range(60):
             for j in range(k): a=2*np.pi*j/k; rr=r[i]*(1+.05*np.sin(z[i]*260)+(.12*noise.noise((z[i]*60,math.cos(a)*1.5,math.sin(a)*1.5)) if prof is not cone else 0)); V.append((rr*math.cos(a),rr*math.sin(a),z[i]))
@@ -160,7 +162,7 @@ def trail(F,P,d,Q,st=1.):
         for i,f in enumerate(F): X=np.eye(4); X[:3,:3]=Q@np.array(Matrix.Rotation(f*.2,3,'Z')); X[:3,3]=P[i]; MM.append(X)
         keyM(o,F,MM)
 def s5b(F):
-    h,H=cover_env(F); u=np.array(F,float); a=char('fsb','s5_e',F); hit=26; B=bl.CL.z['s5_e_B'][hit]; nm=bl.CL.names; i=[k for k,n in enumerate(nm) if 'Spine2' in n][0]; ch=B[i][:3,3].astype(float); c=ch+np.array([.055,.150,-.03]); d=np.array([.02,-1,.0]); d/=np.linalg.norm(d); bg=[o for o in LIB['bullet'] if o.name.startswith('proj')]; Q=np.array(Vector(d).to_track_quat('Z','Y').to_matrix())
+    h,H=cover_env(F); u=np.array(F,float); a=char('fsb','s5_e',F); hit=26; B=bl.CL.z['s5_e_B'][hit]; nm=bl.CL.names; i=[k for k,n in enumerate(nm) if 'Spine2' in n][0]; ch=B[i][:3,3].astype(float); c=ch+np.array([-.05,.145,.02]); d=np.array([.02,-1,.0]); d/=np.linalg.norm(d); bg=[o for o in LIB['bullet'] if o.name.startswith('proj')]; Q=np.array(Vector(d).to_track_quat('Z','Y').to_matrix())
     s=np.interp(u,[1,hit,hit+9,hit+22,64],[-1.35,0,.13,.40,1.9]); P=c+np.outer(s,d)
     for o in bg:
         for sl in o.material_slots: brass(sl.material,True)
@@ -172,17 +174,17 @@ def s5b(F):
     e=bpy.data.objects.new('hitp',None); link(e); e.location=c
     for o in a[1]:
         w=o.modifiers.new('w','WAVE') if 0 else None
-    col=(.40,.35,.28); puff(c,hit,.30,1.0,.42,0,col); volume('puff',np.array(Matrix.Translation(c+[0,.0,0])@Matrix.Rotation(math.radians(-90),4,'X')@Matrix.Scale(.0042,4)@Matrix.Translation((-72,-72,0))),lambda f:(f-hit)*.45 if f>=hit else None,55,col,name='pz'); bk=c+d*.36; volume('puff',np.array(Matrix.Translation(bk)@Matrix.Rotation(math.radians(90),4,'X')@Matrix.Scale(.005,4)@Matrix.Translation((-72,-72,0))),lambda f:(f-hit-14)*.42 if f>=hit+14 else None,45,col,name='pz2')
+    col=(.40,.35,.28); puff(c,hit,.30,1.0,.42,0,col); volume('puff',np.array(Matrix.Translation(c+[0,.0,0])@Matrix.Rotation(math.radians(-90),4,'X')@Matrix.Scale(.0040,4)@Matrix.Translation((-88,-88,0))),lambda f:(f-hit)*.45 if f>=hit else None,55,col,name='pz'); bk=c+d*.36; volume('puff',np.array(Matrix.Translation(bk)@Matrix.Rotation(math.radians(90),4,'X')@Matrix.Scale(.0045,4)@Matrix.Translation((-88,-88,0))),lambda f:(f-hit-14)*.42 if f>=hit+14 else None,45,col,name='pz2')
     debris(70,c+[0,.01,0],F,hit,lambda r:np.array([r.normal(0,1.3),abs(r.normal(1.8,1.2)),r.normal(.4,1.2)])*1.,[simple('fib',(.10,.105,.075)),simple('fib2',(.20,.18,.13))],(.0012,.007),fps=24/.055,seed=5,floor=-9)
     debris(50,bk,F,hit+15,lambda r:np.array([r.normal(0,1.2),-abs(r.normal(2.2,1.2)),r.normal(.3,1.1)]),[simple('fib',(.10,.105,.075))],(.0012,.006),fps=24/.055,seed=6,floor=-9)
     bgsmoke(.7); expl((4.5,-26,0),4.5,-30,.15,em=60,light=20000)
-    e=ss(0,64,u); f_=c*(1-0)+np.outer(.02+.22*ss(hit,60,u),d); PC=f_+np.stack([.98-.18*e,.30-.42*e,.10+.05*e],1)+shake(F,lambda f:.003+.012*math.exp(-max(0,f-hit)/3)*(f>=hit),3,12); camera(F,PC,f_+[0,0,.03],50,np.linalg.norm(PC-f_,axis=1),2.8)
+    e=ss(0,64,u); f_=c*(1-0)+np.outer(.02+.22*ss(hit,60,u),d); PC=f_+np.stack([1.02-.12*e,.74-.30*e,.13+.03*e],1)+shake(F,lambda f:.003+.012*math.exp(-max(0,f-hit)/3)*(f>=hit),3,12); camera(F,PC,f_+[0,0,.03],50,np.linalg.norm(PC-f_,axis=1),2.8)
 def s6(F):
     h,H=cover_env(F); a=char('fsb','s6_s',F,weapon='m40'); u=np.array(F); char('swat','s4_h',F); f0=46; W=a[3]; flash(W@np.array(Matrix.Translation((0,-.33,0))),F,{f0},1.7,900)
     char('swat','s1_0',F,off=(1.0,-1,0)); char('swat','s1_1',F,off=(-1.,2,0)); tank(F,np.stack([np.full(len(F),4.6),9-u/24*1.5,np.zeros(len(F))],1)); 
     puff(W[0][:3,:3]@np.array([0,-.9,.0])+W[0][:3,3],f0+1,.7,.5,1.,0,(.6,.57,.53)); plume((14,36,0),1.3,1,0,40,.5); plume((-17,48,0),1.4,1,0,90,.5)
-    l=bpy.data.lights.new('fill','AREA'); l.energy=22; l.size=3; l.color=(.75,.86,1); o=link(bpy.data.objects.new('fill',l)); o.location=(1.2,-33.6,8.6); o.rotation_euler=(math.radians(60),0,math.radians(-30))
-    hd=np.array([-1.35,-31.75,7.6]); e=ss(0,72,u); K=lambda f:.006+.05*math.exp(-max(0,f-f0)/4)*(f>=f0); PC=np.stack([-2.15+.12*e,-32.95+.25*e,7.92-.06*e],1)+shake(F,K,2.,13); L=np.stack([-1.05+0*e,-29.+0*e,7.18+0*e],1)+shake(F,K,2.,14); fo=np.interp(u,[1,18,34],[1.25,1.25,33]); camera(F,PC,L,30,fo,2.0)
+    l=bpy.data.lights.new('fill','AREA'); l.energy=190; l.size=2.6; l.color=(.75,.86,1); o=link(bpy.data.objects.new('fill',l)); o.location=(-3.6,-33.4,8.75); o.rotation_euler=Vector((-2.2,-1.6,1.0)).to_track_quat('Z','Y').to_euler()
+    hd=np.array([-1.35,-31.75,7.6]); e=ss(0,72,u); K=lambda f:.006+.05*math.exp(-max(0,f-f0)/4)*(f>=f0); PC=np.stack([-2.25+.12*e,-33.25+.25*e,7.98-.06*e],1)+shake(F,K,2.,13); L=np.stack([-1.02+0*e,-29.6+0*e,7.05+0*e],1)+shake(F,K,2.,14); fo=np.interp(u,[1,18,34],[1.25,1.25,33]); camera(F,PC,L,30,fo,2.0)
 def s7(F):
     h,H=cover_env(F); a=char('swat','s7_h',F); flash(a[3],F,{2,6},1.1,700); u=np.array(F); f0=15; ip=np.array([-.30,-.02,.98]); tracer((-1.35,-30.6,7.75),ip,f0-1.6,420,F,.01,3.); bgsmoke()
     conc=[simple('c1',(.42,.39,.35)),simple('c2',(.33,.31,.28))]; debris(230,lambda r:ip+r.normal(0,.05,3),F,f0,lambda r:np.array([r.normal(-.2,1.5),r.normal(1.9,1.6),r.uniform(.3,4.2)]),conc,(.003,.045),fps=24/.6,seed=8); puff(ip+[0,.03,-.05],f0,.75,1.5,1.0,0,(.62,.58,.52)); puff(ip+[0,.05,-.1],f0,1.2,.8,.7,90,(.62,.58,.52))
@@ -205,7 +207,7 @@ def s8(F):
     w=link(joined('m4',('m4_bullet',)).copy()); w.matrix_world=Matrix.Translation((.62,.26,.50))@Euler3(-72,8,-18); bgsmoke()
     conc=[simple('c1',(.42,.39,.35)),simple('c2',(.33,.31,.28))]
     for i,(x,z,g0) in enumerate([(.25,1.0,10),(-.35,1.0,31),(.1,1.02,60)]): puff((x,-.02,z-.04),g0,.8,1.2,1.,0,(.62,.58,.52)); debris(70,(x,0,z),F,g0,lambda r:np.array([r.normal(0,1.2),r.normal(1.2,1.2),r.uniform(.5,3.4)]),conc,(.002,.022),fps=24/.8,seed=70+i); tracer((-1.35,-30.6,7.75),(x,-.05,z),g0-1.5,420,F,.01,3.)
-    expl((-5.2,13.5,0),4.0,48,1.5,em=60,light=26000); K=lambda f:.006+sum(.02*math.exp(-max(0,f-q)/4)*(f>=q) for q in(10,31,50,60)); e=ss(0,84,u); g2=np.stack([np.convolve(np.pad(g[:,k],5,'edge'),np.ones(11)/11,'valid') for k in range(3)],1); face=np.array([-.02,.42,1.34]); up=ss(54,72,u)[:,None]; tg=g2*(1-up)+face*up; PC=np.array([-.42,-.0,0])+np.stack([.05*e,-.62+.0*e,.0*e],1)+tg*[1,0,1]+np.array([0,.32,.10]); PC[:,1]=np.maximum(-.02,PC[:,1])*0+.02; PC=np.stack([-.62+.16*e,.045+.0*e,1.20+.06*e],1); PC+=shake(F,K,3,17); camera(F,PC,tg+shake(F,K,3.2,18),44,np.linalg.norm(PC-tg,axis=1),2.8,clip=.01)
+    expl((-5.2,13.5,0),4.0,48,1.5,em=60,light=26000); K=lambda f:.006+sum(.02*math.exp(-max(0,f-q)/4)*(f>=q) for q in(10,31,50,60)); e=ss(0,84,u); g2=np.stack([np.convolve(np.pad(g[:,k],5,'edge'),np.ones(11)/11,'valid') for k in range(3)],1); face=np.array([-.02,.45,1.36]); up=ss(54,72,u)[:,None]; tg=(g2+[.0,.03,.02])*(1-up)+face*up; PC=np.stack([.34-.12*e,-.36+.0*e,1.46-.06*e],1)+shake(F,K,3,17); camera(F,PC,tg+shake(F,K,3.2,18),46,np.linalg.norm(PC-tg,axis=1)-.02,2.8,clip=.01)
 def gpath(f,rel=31):
     """grenade path: release (frame rel of s9) to window. returns position"""
     X=bl.CL.z['s9_h_X'][rel][:3,3].astype(float); t=(f-rel)/24; E=WIN+np.array([.1,-.2,-.05]); Tf=1.75; v=(E-X)/Tf; v[2]+=4.905*Tf; return X+np.outer(t,v)-np.outer(t**2,[0,0,4.905]) if np.ndim(t) else X+v*t-np.array([0,0,4.905])*t*t
@@ -222,7 +224,7 @@ def s10(F):
     if k.any(): q=(tt[k]-1.75)[:,None]; P[k]=gpath(31+1.75*24)+q*np.array([.05,-9.5,-3.2])
     MM=[]; 
     for i in range(len(F)): X=np.eye(4); X[:3,:3]=np.array(Matrix.Rotation(-u[i]*.13,3,'X')@Matrix.Rotation(.5+u[i]*.05,3,'Y')); X[:3,3]=P[i]; MM.append(X)
-    gren(F,np.array(MM)); plume((14,36,0),1.3,1,0,40,.2); plume((-17,48,0),1.4,1,0,90,.2); l=bpy.data.lights.new('fill','AREA'); l.energy=26; l.size=2.5; l.color=(.75,.86,1); o=link(bpy.data.objects.new('fill',l)); o.location=(.6,-33.8,8.5); o.rotation_euler=(math.radians(60),0,math.radians(-15))
+    gren(F,np.array(MM)); plume((14,36,0),1.3,1,0,40,.2); plume((-17,48,0),1.4,1,0,90,.2); l=bpy.data.lights.new('fill','AREA'); l.energy=170; l.size=2.5; l.color=(.75,.86,1); o=link(bpy.data.objects.new('fill',l)); o.location=(-3.6,-33.2,8.7); o.rotation_euler=Vector((-2.0,-1.4,1.0)).to_track_quat('Z','Y').to_euler()
     e=ss(0,48,u); PC=np.stack([-2.02+.05*e,-33.0+.18*e,7.62+.03*e],1)+shake(F,.003,1.5,21); L=P*.55+np.array([-1.45,-30.6,7.65])*.45; camera(F,PC,L,32,np.linalg.norm(PC-P,axis=1),2.0)
 def s11(F):
     f0=12; tb=lambda f:(f-f0)/24; h,H=cover_env(F,tb); a=char('swat','s11_h',F,weapon=None); u=np.array(F); bl_=np.array([-1.62,-32.1,7.7])
@@ -238,7 +240,7 @@ def s11(F):
     debris(46,bl_+[0,1.2,0],F,f0,past,dk+hot[:1],(.015,.07),seed=25)
     for i,(x,y,g0) in enumerate([(-1.4,-3.2,f0+22),(2.6,-1.6,f0+24),(.7,-5.5,f0+20),(3.4,2.0,f0+27),(-2.9,1.4,f0+29),(1.7,-8,f0+18),(-.5,-.6,f0+25)]): puff((x,y,h(x,y)),g0,1.9,1.3); debris(22,(x,y,.05),F,g0,lambda r:np.array([r.normal(0,1.6),r.normal(.8,1.6),r.uniform(2,6)]),dk,(.006,.035),seed=90+i)
     for k in range(14): puff((-7+k*1.05,-24.+6*math.sin(k*1.7),0),f0+3+k*.35,4.6,.55,.75,k*50) # shock wave dust
-    e=ss(0,156,u); K=lambda f:.015+.17*math.exp(-max(0,f-f0-2)/11)*(f>=f0+2)+.05*math.exp(-((f-f0-70)/22.)**2); PC=np.stack([1.75-.35*e,4.6-.5*e,1.15+.25*e],1)+shake(F,K,3.4,23); L=np.stack([-.55+0*e,-30.+0*e,5.9-1.2*ss(60,150,u)],1)+shake(F,lambda f:9*K(f),3.4,24); camera(F,PC,L,30,np.interp(u,[1,150],[14,14]),4.)
+    e=ss(0,156,u); K=lambda f:.015+.17*math.exp(-max(0,f-f0-2)/11)*(f>=f0+2)+.05*math.exp(-((f-f0-70)/22.)**2); PC=np.stack([1.45-.25*e,5.3-.5*e,.72+.22*e],1)+shake(F,K,3.4,23); L=np.stack([-.75+0*e,-30.+0*e,4.9-.9*ss(60,150,u)],1)+shake(F,lambda f:9*K(f),3.4,24); camera(F,PC,L,26,12,4.)
 def s12(F):
     tb=lambda f:5.6+f/24*.9; h,H=cover_env(F,lambda f:8.); a=char('swat','s12_h',F); char('swat','s12_a',F); char('swat','s12_b',F); u=np.array(F)
     house_dust(1,.30,134,.85); plume((-1,-36,1.5),.62,.8,0,20,.6,5.); plume((-13,-52,0),1.15,.9,20,0,.5); plume((19,-62,0),1.5,.9,-10,60,.45); tank(F,np.stack([np.full(len(F),5.2),10.5-u/24*2.0,np.zeros(len(F))],1))

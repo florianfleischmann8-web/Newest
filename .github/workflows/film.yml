@@ -36,7 +36,7 @@ jobs:
         with: { path: ~/assets, key: "sim-dust-v2", restore-keys: "sim-dust-v2" }
       - if: matrix.job.render
         uses: actions/cache/restore@v4
-        with: { path: ~/assets, key: "sim-puff-v2", restore-keys: "sim-puff-v2" }
+        with: { path: ~/assets, key: "sim-puff-v3", restore-keys: "sim-puff-v3" }
       - if: matrix.job.render
         uses: actions/cache/restore@v4
         with: { path: ~/assets, key: "sim-plume-v1", restore-keys: "sim-plume-v1" }

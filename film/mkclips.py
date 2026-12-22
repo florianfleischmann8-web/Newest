@@ -29,8 +29,8 @@ SH4=(10,14,18,46,72); add('s4_h',aimclip(N['s4'],'kneel',(0,.62,0),0,(0,-1,.0),s
 # S5b enemy hit in slow motion
 o=Out(N['s5b']); hit=26
 for f in range(N['s5b']):
-    G,h=rig.retarget(S['idle'],f*.15);h=h*[0,0,1];q=max(0,f-hit);a=1-np.exp(-q/22.);sh=np.exp(-((q-3)/3.)**2)*(q>0)
-    G=lean(G,-24*a-2.5*sh);G=lean(G,-13*a,'z');G=lean(G,-5*a,'y');d=nrm(np.array([.02,-1,.0+.35*a]));H0=G['Head'];Gh,W,t=aim_weapon(G,h,d)
+    G,h=cyc(S['walk'],3+f*.16*np.exp(-max(0,f-hit)/12.));h=h*[0,0,1];q=max(0,f-hit);a=1-np.exp(-q/22.);sh=np.exp(-((q-3)/3.)**2)*(q>0)
+    G=lean(G,-24*a-2.5*sh);G=lean(G,-13*a,'z');G=lean(G,-5*a,'y');Gh=G;W,t=low_ready(G,h);t=t+np.array([0,-.02,-.10])
     if q: Gh['Head']=ax('x',26*a)@Gh['Head'];W=ax('x',-16*a)@ax('y',14*a)@W;t=t+np.array([-.05,-.03,-.05])*a
     Gh['LeftUpLeg']=ax('x',7*a)@Gh['LeftUpLeg'];Gh['RightUpLeg']=ax('x',-6*a)@Gh['RightUpLeg']
     Gh=hold(Gh,h,W,t);o.put(f,Gh,h,W,t,180,(-3.0,-19.0-.12*a,0))
