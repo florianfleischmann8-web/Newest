@@ -1,9 +1,8 @@
-cd ~/assets; df -h . | tail -1
-dl(){ u="https://www.mediafire.com/file/$1/file"; h=$(curl -sSL -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/130" "$u"); l=$(echo "$h" | grep -oE 'https://download[^"'"'"' ]+' | head -1); [ -z "$l" ] && l=$(echo "$h" | grep -oE 'data-scrambled-url="[^"]+"' | head -1 | cut -d'"' -f2 | base64 -d); echo "$2 -> ${l:0:90}"; [ -n "$l" ] && curl -sSL -A "Mozilla/5.0 Chrome/130" -o $2.zip "$l"; ls -la $2.zip; file $2.zip; unzip -l $2.zip | awk 'NR<9||/total|files/'; }
-dl $1 $2; mkdir -p x_$2; unzip -q -o $2.zip -d x_$2; rm $2.zip
-python - $2 <<'P'
-import openvdb,glob,sys,os,numpy as np
-n=sys.argv[1]; fs=sorted(glob.glob(f'x_{n}/**/*.vdb',recursive=True)); print(len(fs),'frames')
-for f in fs[::max(1,len(fs)//14)]:
-    gs=openvdb.readAll(f)[0]; print(os.path.basename(f),os.path.getsize(f)//1024,'kB',[(g.name,type(g).__name__,g.activeVoxelCount(),g.evalActiveVoxelBoundingBox(),[round(x,2) for x in g.evalMinMax()] if 'Float' in type(g).__name__ else '',round(g.transform.voxelSize()[0],4)) for g in gs])
-P
+cd ~/assets; df -h . | tail -1; ls -la
+n=$2
+if [ ! -d $n ]; then
+h=$(curl -sSL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36" "https://www.mediafire.com/file/$1/file"); l=$(echo "$h" | grep -oE 'https://download[0-9]+\.mediafire\.com/[^"]+' | head -1); echo "link ${l:0:60}"
+curl -sSL -o $n.zip "$l"; ls -la $n.zip; unzip -l $n.zip | awk 'NR<9'; mkdir x; unzip -q -o $n.zip -d x; rm $n.zip; mkdir $n; find x -name "*.vdb" -exec mv {} $n/ \; ; find x -type f | head; rm -rf x
+fi
+du -sh $n; ls $n | head -3; ls $n | wc -l; ls -laS $n | sed -n 2,4p
+python $GITHUB_WORKSPACE/film/vdbprev.py $n 2>&1 | grep -vE "^Fra|INFO|Saved"
