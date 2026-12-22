@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import openvdb as v; print('sys openvdb',v)
+    ^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'openvdb'
+sys pyopenvdb <module 'pyopenvdb' from '/usr/lib/python3/dist-packages/pyopenvdb.cpython-314-x86_64-linux-gnu.so'>
+ERROR: No matching distribution found for openvdb
+-rw-r--r-- 1 runner runner 5405 Dec 22 16:27 p.html
+<title>Just a moment...
+LINK 
+-rw-r--r-- 1 runner runner 5387 Dec 22 16:27 p.html
+<title>Just a moment...
+LINK 
+-rw-r--r-- 1 runner runner 5399 Dec 22 16:28 p.html
+<title>Just a moment...
+LINK 
+EXIT 1
