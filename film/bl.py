@@ -126,7 +126,7 @@ def ruins(M):
 class House:
     def __init__(s,M):
         V,U,F,m,S=readgeo('house'); S=S.reshape(-1,2); s.n=len(S); s.ob=[]; ends=np.vstack([S[1:],[len(V),len(F)]])
-        r=np.fromfile(A+'dust/rigid.bin',np.int32,2); s.nf=int(r[1]); assert r[0]==s.n,(r,s.n); s.R=np.fromfile(A+'dust/rigid.bin',np.float32,offset=8).reshape(s.nf,s.n,7)
+        d=np.cumsum(np.load(DATA+'rigid.npz')['d'].astype(np.int32),axis=0).astype(np.int16).astype(np.float32); s.nf=len(d); assert d.shape[1]==s.n; d[...,:3]/=800; d[...,3:]/=32767; s.R=d
         for i in range(s.n):
             a,b=S[i],ends[i]; f=F[a[1]:b[1]].copy(); f[f>=0]-=a[0]; o=meshobj(f'c{i}',V[a[0]:b[0]],f,[M[1],M[2],M[3],M[4]],np.clip(m[a[1]:b[1]]-1,0,3),rest=U[a[0]:b[0]]); link(o); s.ob.append(o)
         q=s.R[:,:,3:7]; w,x,y,z=[q[...,k] for k in range(4)]
