@@ -36,13 +36,13 @@ jobs:
         with: { path: ~/assets, key: "sim-dust-v2", restore-keys: "sim-dust-v2" }
       - if: matrix.job.render
         uses: actions/cache/restore@v4
-        with: { path: ~/assets, key: "sim-puff-v3", restore-keys: "sim-puff-v3" }
+        with: { path: ~/assets, key: "sim-puff-v4", restore-keys: "sim-puff-v4" }
       - if: matrix.job.render
         uses: actions/cache/restore@v4
-        with: { path: ~/assets, key: "sim-plume-v1", restore-keys: "sim-plume-v1" }
+        with: { path: ~/assets, key: "sim-plume-v2", restore-keys: "sim-plume-v2" }
       - if: matrix.job.render
         uses: actions/cache/restore@v4
-        with: { path: ~/assets, key: "sim-muzzle-v1", restore-keys: "sim-muzzle-v1" }
+        with: { path: ~/assets, key: "sim-muzzle-v2", restore-keys: "sim-muzzle-v2" }
       - run: |
           pip -q install bpy==5.3.1 numpy scipy pillow 2>&1 | tail -1
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libegl1 libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libgl1 >/dev/null 2>&1
