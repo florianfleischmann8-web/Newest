@@ -2,7 +2,6 @@
 t=8.00 broken 6962/8622 meanv 0.02 top 6.3 fallen 2650
 t=8.50 broken 6962/8622 meanv 0.02 top 6.3 fallen 2650
 t=9.00 broken 6962/8622 meanv 0.02 top 6.3 fallen 2651
-cp: target '/home/runner/work/Newest/Newest/film/data/': No such file or directory
 fluid.cpp: In function ‘int main()’:
 fluid.cpp:12:132: warning: ignoring return value of ‘size_t fread(void*, size_t, size_t, FILE*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
    12 | int main(){initNoise();auto C=buildHouse(HW,HD,NFL,.56f,11,M_PLASTER);int N=C.size();FILE*f=fopen("rigid.bin","rb");int hd[2];fread(hd,4,2,f);vector<F> R((size_t)N*7*hd[1]);fread(R.data(),4,R.size(),f);fclose(f);
@@ -25,23 +24,23 @@ fluid t=5.51 vmax 9.0 dust 281827
 fluid t=6.01 vmax 3.8 dust 242689
 fluid t=6.51 vmax 3.2 dust 207842
 fluid t=7.01 vmax 4.7 dust 177616
-/home/runner/assets/dust 169 frames 676 MB
-total 695756
-drwxr-xr-x 2 runner runner     4096 Dec 22 16:47 .
-drwxr-xr-x 3 runner runner     4096 Dec 22 16:47 ..
--rw-r--r-- 1 runner runner   155840 Dec 22 16:47 breaks.bin
--rw-r--r-- 1 runner runner      626 Dec 22 16:47 f_0000.vdb
+/home/runner/assets/dust 169 frames 372 MB
+total 398576
+drwxr-xr-x 2 runner runner     4096 Dec 22 17:42 .
+drwxr-xr-x 3 runner runner     4096 Dec 22 17:42 ..
+-rw-r--r-- 1 runner runner   155840 Dec 22 17:42 breaks.bin
+-rw-r--r-- 1 runner runner      626 Dec 22 17:42 f_0000.vdb
 171
 f_0003.vdb [('density', 'FLOAT')]
-  bbox [47.5, -0.5, -0.5] [159.5, 239.5, 159.5]
-  big (Vector((143.5, 119.5, 79.5)), 187.6166303929372)
+  bbox [71.5, 39.5, -0.5] [183.5, 143.5, 87.5]
+  big (Vector((131.5, 131.5, 51.5)), 178.30311270418136)
 f_0010.vdb [('density', 'FLOAT')]
-  bbox [31.5, -0.5, -0.5] [191.5, 239.5, 159.5]
+  bbox [47.5, 31.5, -0.5] [199.5, 175.5, 87.5]
 f_0020.vdb [('density', 'FLOAT')]
-  bbox [23.5, -0.5, -0.5] [239.5, 239.5, 159.5]
+  bbox [31.5, 15.5, -0.5] [207.5, 223.5, 103.5]
 f_0037.vdb [('density', 'FLOAT')]
-  bbox [47.5, -0.5, -0.5] [263.5, 239.5, 159.5]
+  bbox [15.5, 47.5, -0.5] [239.5, 239.5, 103.5]
 f_0067.vdb [('density', 'FLOAT')]
-  bbox [23.5, -0.5, -0.5] [263.5, 239.5, 159.5]
+  bbox [-0.5, 23.5, -0.5] [263.5, 239.5, 103.5]
 f_0118.vdb [('density', 'FLOAT')]
-  bbox [-0.5, -0.5, -0.5] [263.5, 239.5, 159.5]
+  bbox [-0.5, -0.5, -0.5] [263.5, 239.5, 103.5]
