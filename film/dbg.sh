@@ -1,0 +1,1 @@
+pip -q install OpenEXR opencv-python-headless; mkdir -p /tmp/geo; cd /tmp/geo; g++ -O2 -ffast-math -march=native -o geo $GITHUB_WORKSPACE/film/sim/geo.cpp && ./geo; python $GITHUB_WORKSPACE/film/dbg.py 2>&1 | grep -vE "INFO|Deprec|use_nodes|^Fra|Saved|^$"
