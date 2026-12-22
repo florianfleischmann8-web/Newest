@@ -86,7 +86,7 @@ def geomats(sf=0):
     f=ramp(t,nz(t,v,.35),.44,.60); o=blendpbr(t,f,a,b); g=ramp(t,nz(t,v,.22,7),.56,.63); o=blendpbr(t,g,o,c)
     st=ramp(t,nz(t,N_scale(t,v,(1.6,1.6,.18)),1.0,6),.42,.72); o['diff']=mixc(t,mth(t,'MULTIPLY',st,.62),o['diff'],mixc(t,1.0,o['diff'],(.33,.28,.23,1),'MULTIPLY'))
     sp=N(t,'ShaderNodeSeparateXYZ'); t.links.new(v,sp.inputs[0]); low=mth(t,'SUBTRACT',1,ramp(t,mth(t,'ADD',sp.outputs[2],mth(t,'MULTIPLY',nz(t,v,.9),1.6)),.9,2.6)); o['diff']=mixc(t,mth(t,'MULTIPLY',low,.6),o['diff'],mixc(t,1.0,o['diff'],(.42,.35,.27,1),'MULTIPLY')); finish(t,o,.035,(.93,.86,.76)); M[1]=m
-    m,t=nt('conc'); v=attr(t); a=pbr(t,'rebar_reinforced_concrete',v,1.5); b=pbr(t,'broken_wall',v,1.7); o=blendpbr(t,ramp(t,nz(t,v,.5),.46,.56),a,b); finish(t,o,.05,(.86,.82,.77)); M[2]=m
+    m,t=nt('conc'); v=attr(t); a=pbr(t,'rebar_reinforced_concrete',v,1.5); b=pbr(t,'brick_wall_006',v,1.9); o=blendpbr(t,ramp(t,nz(t,v,.5),.46,.56),a,b); finish(t,o,.05,(.80,.75,.69)); M[2]=m
     m,t=nt('inner'); v=attr(t); a=pbr(t,'painted_plaster_wall',v,2.2); b=pbr(t,'damaged_plaster',v,2.); o=blendpbr(t,ramp(t,nz(t,v,.5),.45,.6),a,b); finish(t,o,.02,(.72,.74,.66)); M[3]=m
     m,t=nt('wood'); p=t.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(.16,.125,.095,1); p.inputs['Roughness'].default_value=.75; M[4]=m
     return M
@@ -198,7 +198,9 @@ def Euler3(x,y,z): return Matrix.Rotation(math.radians(z),4,'Z')@Matrix.Rotation
 VOL=[]
 def volume(seq,M,idx,dens,col=(.5,.45,.4),em=0,emcol=None,aniso=.35,name='vol',absorb=None):
     """seq folder; idx(frame)->file index or None; M(frame)->4x4"""
-    fs=sorted(glob.glob(A+seq+'/*.vdb')); v=bpy.data.volumes.new(name); o=link(bpy.data.objects.new(name,v)); m,t=nt(name); t.nodes.clear(); ou=N(t,'ShaderNodeOutputMaterial'); p=N(t,'ShaderNodeVolumePrincipled'); t.links.new(p.outputs[0],ou.inputs['Volume']); p.inputs['Density'].default_value=dens; p.inputs['Color'].default_value=(*col,1); p.inputs['Anisotropy'].default_value=aniso
+    fs=sorted(glob.glob(A+seq+'/*.vdb')); print('NO VDB',seq) if not fs else None
+    if not fs: return None
+    v=bpy.data.volumes.new(name); o=link(bpy.data.objects.new(name,v)); m,t=nt(name); t.nodes.clear(); ou=N(t,'ShaderNodeOutputMaterial'); p=N(t,'ShaderNodeVolumePrincipled'); t.links.new(p.outputs[0],ou.inputs['Volume']); p.inputs['Density'].default_value=dens; p.inputs['Color'].default_value=(*col,1); p.inputs['Anisotropy'].default_value=aniso
     if em:
         a=N(t,'ShaderNodeAttribute',_attribute_name='flames'); r=N(t,'ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.0; e[0].color=(0,0,0,1); e[1].position=1; e[1].color=(1,.62,.26,1)
         for pos,c in((.12,(.02,.002,0,1)),(.35,(.55,.075,.008,1)),(.65,(1,.27,.045,1))): q=e.new(pos); q.color=c
@@ -213,9 +215,9 @@ def T(x,y,z,s=1,rz=0,pre=None):
     m=Matrix.Translation((x,y,z))@Matrix.Rotation(math.radians(rz),4,'Z')@Matrix.Scale(s,4); return np.array(m@pre if pre else m)
 def expl(loc,size,f0,rate=1.6,dens=.9,em=55,rz=0,col=(.22,.19,.165),start=2,end=199,light=None):
     """EmberGen ground explosion; size = metres per 100 voxels"""
-    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*3.2/max(s*20,.3)*.35,col,em*.17/max(s*20,.3)*.35,name='expl')
+    s=size/100; volume('ground',T(loc[0],loc[1],loc[2]+160*s*.98,s,rz),lambda f:(start+(f-f0)*rate) if f>=f0 and start+(f-f0)*rate<end else None,dens*3.2/max(s*20,.3)*.35,col,em*.085/max(s*20,.3)*.35,name='expl')
     if light:
-        l=bpy.data.lights.new('el','POINT'); l.color=(1,.5,.18); light=light*.30; l.shadow_soft_size=1.2*size/5; o=link(bpy.data.objects.new('el',l)); o.location=(loc[0],loc[1],loc[2]+size*.55); LG.append((l,lambda f,f0=f0:light*(0 if f<f0 else math.exp(-max(0,f-f0-3)/9.)*min(1,(f-f0+1)/2))))
+        l=bpy.data.lights.new('el','POINT'); l.color=(1,.5,.18); light=light*.16; l.shadow_soft_size=1.2*size/5; o=link(bpy.data.objects.new('el',l)); o.location=(loc[0],loc[1],loc[2]+size*.55); LG.append((l,lambda f,f0=f0:light*(0 if f<f0 else math.exp(-max(0,f-f0-3)/9.)*min(1,(f-f0+1)/2))))
 LG=[]
 def updl(f):
     for l,e in LG: l.energy=max(0,e(f)); 

@@ -8,7 +8,7 @@ def readexr(f):
         if os.environ.get('EXRDBG'): print(list(ch))
         k=[c for c in ch if 'Combined' in c]; rgb=np.stack([ch[next(c for c in k if c.endswith(q))] for q in 'RGB'],-1).astype(np.float32); mz=[c for c in ch if 'Mist' in c]; mist=ch[mz[0]].astype(np.float32) if mz else np.zeros(rgb.shape[:2],np.float32)
     return rgb,mist
-LOOK=dict(s1=(.95,.0050),s2=(1.0,.0055),s3=(.95,.005),s4=(1.,.0045),s5=(1.,.004),s5b=(1.05,.0045),s6=(1.1,.004),s7=(1.,.0045),s8=(1.1,.0045),s9=(1.,.0045),s10=(1.15,.004),s11=(.95,.0045),s12=(1.,.0055))
+LOOK=dict(s1=(.95,.0050),s2=(1.0,.0055),s3=(.95,.005),s4=(1.,.0045),s5=(1.,.004),s5b=(1.2,.0045),s6=(1.1,.004),s7=(1.,.0045),s8=(1.05,.0045),s9=(1.15,.0045),s10=(1.15,.004),s11=(.95,.0045),s12=(1.1,.0045))
 def aces(x): return np.clip(x*(2.51*x+.03)/(x*(2.43*x+.59)+.14),0,1)
 def grade(c,mist,shot,i):
     fg0=0;ex,fg=LOOK.get(shot,(1,.005)); h,w=c.shape[:2]; s=w/1920; c=np.clip(np.nan_to_num(c),0,200); m2=cv2.medianBlur(np.minimum(mist,.55).astype(np.float32),5); lum=np.clip(c.mean(2),0,4).astype(np.float32); m2=cv2.ximgproc.guidedFilter(np.sqrt(lum),m2,max(4,int(10*s)),.004) if hasattr(cv2,'ximgproc') else cv2.GaussianBlur(m2,(0,0),2*s); f=1-np.exp(-np.clip(m2,0,1)*200*fg); fogc=np.array([.50,.46,.415],np.float32); c=c*(1-f[...,None])+fogc*f[...,None]; c=c*ex
