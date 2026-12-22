@@ -1,0 +1,17 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+ground
+hdri
+lib.blend
+muzzle
+plume
+tex
+00:07.143  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 7 s objs 5656
+s4 11 53.4 s
+s4 47 50.9 s
+s4 76 51.4 s
+00:07.173  cycles           | WARNING CUEW initialization failed: Error opening the library
+terminate called after throwing an instance of 'openvdb::v13_0::ArithmeticError'
+  what():  ArithmeticError: Non-zero scale values required
