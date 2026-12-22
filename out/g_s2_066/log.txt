@@ -1,0 +1,33 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:07.110  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 7 s objs 5960
+s2 66 223.2 s
+s2 67 215.7 s
+s2 68 209.4 s
+s2 69 201.7 s
+s2 70 199.5 s
+s2 71 189.7 s
+s2 72 179.9 s
+s2 73 177.5 s
+[ WARN:0@0.334] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.620] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.895] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.171] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.444] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.718] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.992] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.273] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+total 1248
+drwxr-xr-x  2 runner runner    4096 Dec 22 23:13 .
+drwxrwxrwt 15 root   root      4096 Dec 22 23:12 ..
+-rw-r--r--  1 runner runner 1268157 Dec 22 23:13 s2_0066.mkv
