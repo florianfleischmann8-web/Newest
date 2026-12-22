@@ -1,0 +1,45 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+dust
+ground
+hdri
+lib.blend
+muzzle
+plume
+puff
+tex
+00:07.643  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 7 s objs 7075
+s11 58 317.5 s
+s11 59 310.8 s
+s11 60 302.5 s
+s11 61 294.7 s
+s11 62 287.1 s
+s11 63 278.6 s
+s11 64 270.4 s
+s11 65 263.4 s
+s11 66 257.0 s
+s11 67 253.8 s
+s11 68 250.0 s
+s11 69 245.5 s
+s11 70 239.9 s
+s11 71 235.4 s
+[ WARN:0@0.326] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.612] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@0.889] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.173] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.446] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.718] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@1.992] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.266] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.543] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@2.827] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.099] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.369] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.644] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:0@3.919] global loadsave.cpp:1139 imwrite_ An unsupported key(1) was specified and has been ignored.
+total 2644
+drwxr-xr-x  2 runner runner    4096 Dec 22 21:24 .
+drwxrwxrwt 15 root   root      4096 Dec 22 21:24 ..
+-rw-r--r--  1 runner runner 2697033 Dec 22 21:24 s11_0058.mkv
