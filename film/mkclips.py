@@ -58,7 +58,7 @@ for f in range(N['s8']):
     G['Head']=ax('x',16-30*up)@ax('z',-4+6*up)@rig.R0[I['Head']];G['Neck']=ax('x',18-10*up)@rig.R0[I['Neck']]
     R,P=rig.fk(G,h);c=P[I['Spine2']];rise=ss(0,20,f);pull=ss(PIN,PIN+6,f);away=ss(PIN+6,PIN+20,f)
     gc=c+np.array([-.02,-.34,-.16+.17*rise+.008*b]);gc=gc+np.array([-.05,.03,.02])*up
-    fr=np.array([.75,-.62,.25]);kr=np.array([.25,.1,1.]);Rr=handrot('Right',fr,kr);wr=gc-nrm(fr)*.082-palm('Right',fr,kr)*.036
+    fr=np.array([.62,-.74,.10]);kr=np.array([-1.,-.5,.35]);Rr=handrot('Right',fr,kr);wr=gc-nrm(fr)*.090-palm('Right',fr,kr)*.047
     fl=np.array([-.80,-.35,-.15]);kl=np.array([.1,-.2,1.]);Rl=handrot('Left',fl,kl);appr=ss(16,36,f);tgt=gc+np.array([.052,-.012,.045]);wl=tgt-nrm(fl)*.135-palm('Left',fl,kl)*.02
     wl=wl+np.array([.10,.05,-.14])*(1-appr)+np.array([.085,-.05,.015])*pull+np.array([.06,.05,-.22])*away
     G=rig.ik(G,h,'Right',wr,Rr,np.array([-.8,.25,-.7]));G=rig.ik(G,h,'Left',wl,Rl,np.array([.8,.25,-.7]))

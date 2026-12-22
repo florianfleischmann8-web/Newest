@@ -86,7 +86,7 @@ def geomats(sf=0):
     f=ramp(t,nz(t,v,.35),.44,.60); o=blendpbr(t,f,a,b); g=ramp(t,nz(t,v,.22,7),.56,.63); o=blendpbr(t,g,o,c)
     st=ramp(t,nz(t,N_scale(t,v,(1.6,1.6,.18)),1.0,6),.42,.72); o['diff']=mixc(t,mth(t,'MULTIPLY',st,.62),o['diff'],mixc(t,1.0,o['diff'],(.33,.28,.23,1),'MULTIPLY'))
     sp=N(t,'ShaderNodeSeparateXYZ'); t.links.new(v,sp.inputs[0]); low=mth(t,'SUBTRACT',1,ramp(t,mth(t,'ADD',sp.outputs[2],mth(t,'MULTIPLY',nz(t,v,.9),1.6)),.9,2.6)); o['diff']=mixc(t,mth(t,'MULTIPLY',low,.6),o['diff'],mixc(t,1.0,o['diff'],(.42,.35,.27,1),'MULTIPLY')); finish(t,o,.035,(.93,.86,.76)); M[1]=m
-    m,t=nt('conc'); v=attr(t); a=pbr(t,'rebar_reinforced_concrete',v,1.5); b=pbr(t,'brick_wall_006',v,1.9); o=blendpbr(t,ramp(t,nz(t,v,.5),.46,.56),a,b); finish(t,o,.05,(.80,.75,.69)); M[2]=m
+    m,t=nt('conc'); v=attr(t); a=pbr(t,'rough_concrete',v,1.8); b=pbr(t,'concrete_wall_008',v,2.4); o=blendpbr(t,ramp(t,nz(t,v,.5),.46,.56),a,b); br=pbr(t,'brick_wall_006',v,1.7); o=blendpbr(t,ramp(t,nz(t,v,.8),.60,.64),o,br); finish(t,o,.05,(.80,.75,.69)); M[2]=m
     m,t=nt('inner'); v=attr(t); a=pbr(t,'painted_plaster_wall',v,2.2); b=pbr(t,'damaged_plaster',v,2.); o=blendpbr(t,ramp(t,nz(t,v,.5),.45,.6),a,b); finish(t,o,.02,(.72,.74,.66)); M[3]=m
     m,t=nt('wood'); p=t.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(.16,.125,.095,1); p.inputs['Roughness'].default_value=.75; M[4]=m
     return M
@@ -297,7 +297,7 @@ def ground():
     V,Q=g(-9,9,-30,32,.09); link(meshobj('gr',V,Q,[m],smooth=True)); V,Q=g(-90,90,-110,100,.8,-.07); link(meshobj('gr2',V,Q,[m],smooth=True)); return h
 def scatter(h,n=5200,near=None,seed=3):
     r=np.random.default_rng(seed); mt=[]; 
-    for nm,tx,ti in(('r1','rebar_reinforced_concrete',(.9,.86,.8)),('r2','red_brick_plaster_patch_02',(.75,.6,.5)),('r3','dry_ground_rocks',(.9,.8,.7))):
+    for nm,tx,ti in(('r1','rough_concrete',(.9,.86,.8)),('r2','red_brick_plaster_patch_02',(.75,.6,.5)),('r3','dry_ground_rocks',(.9,.8,.7))):
         m,t=nt(nm); c=N(t,'ShaderNodeTexCoord'); oi=N(t,'ShaderNodeObjectInfo'); ad=N(t,'ShaderNodeVectorMath',_operation='ADD'); t.links.new(c.outputs['Object'],ad.inputs[0]); t.links.new(oi.outputs['Location'],ad.inputs[1]); o=pbr(t,tx,ad.outputs[0],6.); finish(t,o,.05,ti); mt.append(m)
     ms=[]
     for k in range(18): V,Q=shard(900+k); ms.append(meshobj('rk',V,Q,[mt[k%3]]).data)
@@ -310,13 +310,14 @@ def scatter(h,n=5200,near=None,seed=3):
 def world(hdr,rot,strength=1.,sun=None):
     sc=bpy.context.scene; w=bpy.data.worlds.new('w'); sc.world=w; w.use_nodes=True; t=w.node_tree; b=t.nodes.get('Background') or t.nodes.new('ShaderNodeBackground'); e=N(t,'ShaderNodeTexEnvironment'); e.image=img(A+f'hdri/{hdr}.hdr'); c=N(t,'ShaderNodeTexCoord'); m=N(t,'ShaderNodeMapping'); m.inputs['Rotation'].default_value=(0,0,math.radians(rot)); t.links.new(c.outputs['Generated'],m.inputs[0]); t.links.new(m.outputs[0],e.inputs[0])
     # clamp the hdri sun, use an own sun lamp for a clean, controllable key light
-    cl=N(t,'ShaderNodeVectorMath',_operation='MINIMUM'); cl.inputs[1].default_value=(6,6,6); t.links.new(e.outputs[0],cl.inputs[0]); t.links.new(cl.outputs[0],b.inputs[0]); b.inputs[1].default_value=strength
+    cl=N(t,'ShaderNodeVectorMath',_operation='MINIMUM'); cl.inputs[1].default_value=(6,6,6); t.links.new(e.outputs[0],cl.inputs[0]); t.links.new(cl.outputs[0],b.inputs[0]); lp=N(t,'ShaderNodeLightPath'); t.links.new(mth(t,'SUBTRACT',strength,mth(t,'MULTIPLY',lp.outputs['Is Camera Ray'],strength-.80)),b.inputs[1])
     w.cycles.sampling_method='AUTOMATIC'
     if sun: l=bpy.data.lights.new('sun','SUN'); l.energy=sun[0]; l.color=sun[1]; l.angle=math.radians(.9); o=link(bpy.data.objects.new('sun',l)); o.rotation_euler=Vector(sun[2]).to_track_quat('Z','Y').to_euler()
 def setdress():
     static('t72wreck',(-5.9,-19.5,-.62),62,1,(0,0),.35)
     static('car3',(4.7,-13.2,.0),28,1,(0,3));static('car7',(-4.9,-7.2,0),104,1,(2,0));static('car1',(5.6,3.2,.0),78,1);static('car3',(-6.2,12.6,0),-70,1,(0,-3));static('car1',(3.7,-24,.0),-20,1)
     for i,(n,x,y,r,s) in enumerate([('heap1',-3.1,-1.6,20,.75),('heap2',6.9,-5.5,40,1.),('heap4',-7.3,1.2,10,1.1),('heap3',7.4,8.8,200,.9),('heap4',5.2,-26.9,80,1.2),('heap2',-6.6,-26.6,130,1.1),('heap1',2.9,.5,240,.6),('heap4',-7.6,22,0,1.1),('heap2',7.8,20,90,1),('heap3',-7.7,-13,30,.9)]): static(n,(x,y,-.06),r,s,dust=.35)
-    for x,y,r in((0,0,270),(-2.25,.18,264),(3.3,-3.0,245),(-4.1,8.2,280),(5.7,-9.4,200)): static('jersey',(x,y,0),r,.93,dust=.35)
+    m,t=nt('barrier'); v=N(t,'ShaderNodeTexCoord').outputs['Object']; a=pbr(t,'rough_concrete',v,1.3); b=pbr(t,'concrete_wall_008',v,1.6); o=blendpbr(t,ramp(t,nz(t,v,1.6),.42,.6),a,b); sp=N(t,'ShaderNodeSeparateXYZ'); t.links.new(v,sp.inputs[0]); dr=mth(t,'SUBTRACT',1,ramp(t,mth(t,'ADD',sp.outputs[2],mth(t,'MULTIPLY',nz(t,v,3.),.5)),.2,.75)); o['diff']=mixc(t,mth(t,'MULTIPLY',dr,.65),o['diff'],mixc(t,1.0,o['diff'],(.55,.45,.34,1),'MULTIPLY')); finish(t,o,.012,(.86,.83,.78)); BAR=m
+    for x,y,r in((0,0,270),(-2.25,.18,264),(3.3,-3.0,245),(-4.1,8.2,280),(5.7,-9.4,200)): [setattr(sl,'link','OBJECT') or setattr(sl,'material',BAR) for q in static('jersey',(x,y,0),r,.93,dust=0) if 'rebar' not in q.name.lower() for sl in q.material_slots]
 def base(hero=False,house=True,rocks=5200):
     M=geomats(); ruins(M); h=ground(); scatter(h,rocks); setdress(); return M,h

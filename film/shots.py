@@ -13,7 +13,7 @@ def house_dust(f0,rate=1.,start=0,k=1.):
     s=.16; X=np.eye(4); 
     # sim grid (x,z,y) voxel -> sim metres -> blender: X=-x, Y=z, Z=y
     O=np.array([-20.8,0,-14.]); A_=np.eye(4); A_[:3,:3]=np.diag([s,s,s]); A_[:3,3]=[-(O[0]+(260-.5)*s),O[2]+s/2,s/2]; A_[:3,3]+=HOFF
-    A_=np.array(A_); volume('dust',A_,lambda f:start+(f-f0)*rate if f>=f0 else None,.62*k,(.60,.51,.41),name='hdust',aniso=.3)
+    A_=np.array(A_); volume('dust',A_,lambda f:start+(f-f0)*rate if f>=f0 else None,.40*k,(.60,.51,.41),name='hdust',aniso=.3)
 def tank(F,P,yaw=90,rec=None,dust=.35):
     """abrams1: gun towards -x ; yaw 90 -> -y"""
     O=[]
@@ -107,7 +107,7 @@ def s2(F):
     plume((-15,52,0),1.2,1.,0,20,.5); plume((14,60,0),1.4,1.,0,70,.5)
     for i,(x,y,f0) in enumerate([(-.9,13.4,6),(-.7,12.5,9),(1.1,11.4,12),(.9,9.2,24),(-1.0,8.1,27),(.75,7.2,52),(.5,6.4,55),(-.8,5.6,58)]): puff((x,y,h(x,y)),f0,.95,1.2); tracer((-1.6,-30,8),(x,y,h(x,y)),f0-1.3,260,F); debris(14,(x,y,h(x,y)+.02),F,f0,lambda r:np.array([r.normal(0,.9),r.normal(0,.9),r.uniform(1.5,4.5)]),[simple('dirt',(.14,.11,.08))],(.004,.022),seed=40+i)
     Bz=bl.CL.z['s2_h_B']; hp=np.array([Bz[min(max(f-1,0),79),1,:3,3] for f in F]); hy=np.convolve(np.pad(hp[:,1],4,'edge'),np.ones(9)/9,'valid'); e=ss(0,80,u)
-    PC=np.stack([.85-1.0*e,hy-3.5+.55*e,.62+.45*e],1)+shake(F,lambda f:.035+.10*math.exp(-max(0,f-34)/7)*(f>=34),2.2,3); L=np.stack([.05-.0*e,hy,1.18+.06*e],1)+shake(F,lambda f:.045+.12*math.exp(-max(0,f-34)/7)*(f>=34),2.4,4); camera(F,PC,L,38,np.linalg.norm(PC-np.stack([hp[:,0],hp[:,1]-.2,np.full(len(F),1.3)],1),axis=1),2.0)
+    PC=np.stack([.85-1.0*e,hy-3.95+.35*e,.70+.40*e],1)+shake(F,lambda f:.028+.04*math.exp(-max(0,f-34)/7)*(f>=34),2.2,3); L=np.stack([.05-.0*e,hy,1.20+.14*e],1)+shake(F,lambda f:.036+.05*math.exp(-max(0,f-34)/7)*(f>=34),2.4,4); camera(F,PC,L,38,np.linalg.norm(PC-np.stack([hp[:,0],hp[:,1]-.2,np.full(len(F),1.3)],1),axis=1),2.0)
 def s3(F):
     load(['swat','abrams1','m4','car1','car3','car7','heap1','heap2','heap3','heap4','t72wreck','jersey']); h,H=env(F)
     a=char('swat','s3_a',F); char('swat','s3_b',F); flash(a[3],F,{6,9,12,34,37},1.2); u=np.array(F); f0=18; q=np.maximum(0,u-f0); r=np.where(u>=f0,.42*np.exp(-q/7.)*(1-np.exp(-(q+.6)/.8)),0); pi=np.where(u>=f0,-1.9*np.exp(-q/8.)*np.sin(np.minimum(q,14)*.42+.35),0)
@@ -194,7 +194,7 @@ def s7(F):
     e=ss(0,60,u); K=lambda f:.010+.055*math.exp(-max(0,f-f0)/4)*(f>=f0)+.03*math.exp(-max(0,f-33)/4)*(f>=33); PC=np.stack([-1.75+.25*e,1.55-.25*e,1.20-.28*e],1)+shake(F,K,3.4,15); L=np.stack([-.02+0*e,.34+0*e,1.10-.24*ss(14,30,u)],1)+shake(F,K,3.6,16); camera(F,PC,L,36,np.linalg.norm(PC-np.array([0,.45,1.15]),axis=1),2.2)
 def gren(F,X,extra=None):
     for o in LIB['m67']:
-        q=link(o.copy()); MM=X@np.array(o.matrix_basis); keyM(q,F,MM,np.ones(len(F)))
+        q=link(o.copy()); MM=X@np.array(o.matrix_basis); keyM(q,F,MM)
         for sl in q.material_slots: dustify(sl.material,.22)
 def ring(F,P):
     me=bpy.data.meshes.new('ring'); import bmesh; V=[];Q=[];R=.0135;r=.0009
@@ -207,7 +207,7 @@ def s8(F):
     h,H=cover_env(F); a=char('swat','s8_h',F,weapon=None); u=np.array(F); gren(F,a[4]); pin=44; W=a[3]; g=a[4][:,:3,3]; rp=np.where((u>=pin)[:,None],W[:,:3,3],g+np.array([.03,-.012,.047])); ring(F,rp)
     w=link(joined('m4',('m4_bullet',)).copy()); w.matrix_world=Matrix.Translation((.62,.26,.50))@Euler3(-72,8,-18); bgsmoke()
     conc=[simple('c1',(.42,.39,.35)),simple('c2',(.33,.31,.28))]
-    for i,(x,z,g0) in enumerate([(.25,1.0,10),(-.35,1.0,31),(.1,1.02,60)]): puff((x,-.02,z-.04),g0,.8,1.2,1.,0,(.62,.58,.52)); debris(70,(x,0,z),F,g0,lambda r:np.array([r.normal(0,1.2),r.normal(1.2,1.2),r.uniform(.5,3.4)]),conc,(.002,.022),fps=24/.8,seed=70+i); tracer((-1.35,-30.6,7.75),(x,-.05,z),g0-1.5,420,F,.01,3.)
+    for i,(x,z,g0) in enumerate([(.85,1.0,10),(-.95,1.0,31),(-.7,1.02,60)]): puff((x,-.10,z-.04),g0,.55,.7,1.3,0,(.62,.58,.52)); debris(70,(x,0,z),F,g0,lambda r:np.array([r.normal(0,1.2),r.normal(1.2,1.2),r.uniform(.5,3.4)]),conc,(.002,.022),fps=24/.8,seed=70+i); tracer((-1.35,-30.6,7.75),(x,-.05,z),g0-1.5,420,F,.01,3.)
     expl((-5.2,13.5,0),4.0,48,1.5,em=60,light=26000); K=lambda f:.006+sum(.02*math.exp(-max(0,f-q)/4)*(f>=q) for q in(10,31,50,60)); e=ss(0,84,u); g2=np.stack([np.convolve(np.pad(g[:,k],5,'edge'),np.ones(11)/11,'valid') for k in range(3)],1); face=np.array([-.02,.45,1.20]); up=ss(54,72,u)[:,None]; tg=(g2+[.0,.03,.02])*(1-up)+face*up; PC=np.stack([.34-.12*e,-.36+.0*e,1.46-.06*e],1)+shake(F,K,3,17); camera(F,PC,tg+shake(F,K,3.2,18),46,np.linalg.norm(PC-tg,axis=1)-.02,2.8,clip=.01)
 def gpath(f,rel=31):
     """grenade path: release (frame rel of s9) to window. returns position"""
@@ -216,7 +216,7 @@ def s9(F):
     h,H=cover_env(F); a=char('swat','s9_h',F); u=np.array(F); rel=31; X=a[4].copy(); 
     for i,f in enumerate(F):
         if f-1>rel: X[i,:3,3]=gpath(f-1,rel); X[i,:3,:3]=np.array(Matrix.Rotation(-(f-rel)*.75,3,'X'))@X[i,:3,:3]
-    gren(F,X); bgsmoke(); 
+    X[:,:3,:3]*=1.35; gren(F,X,1); bgsmoke(); 
     for i,(x,y,f0) in enumerate([(1.3,-1.4,6),(-1.2,-2.1,16),(.7,-3,40),(-.4,-1.2,46)]): puff((x,y,h(x,y)),f0,1.2); tracer((-1.35,-30.6,7.75),(x,y,.05),f0-1.5,420,F,.01,3.)
     e=ss(0,60,u); PC=np.stack([.95-.35*e,3.75-.25*e,1.0+.42*e],1)+shake(F,.03,2.2,19); L=np.stack([-.25-.25*e,-6+0*e,1.75+.85*ss(26,56,u)],1)+shake(F,.05,2.3,20); camera(F,PC,L,31,3.2,2.8)
 def s10(F):
@@ -230,7 +230,7 @@ def s10(F):
 def s11(F):
     f0=12; tb=lambda f:(f-f0)/24; h,H=cover_env(F,tb); a=char('swat','s11_h',F,weapon=None); u=np.array(F); bl_=np.array([-1.62,-32.1,7.7])
     plume((-13,-52,0),1.15,.9,20,0,.5); plume((19,-62,0),1.5,.9,-10,60,.45)
-    house_dust(f0,1.); expl(bl_+[0,1.6,-1.9],6.4,f0,2.1,em=85,light=420000); expl(bl_+[.6,2.6,-1.2],4.6,f0+1,1.9,em=80,rz=140); expl((2.,-31.4,.2),5.2,f0+11,1.8,em=75,rz=60,light=160000)
+    house_dust(f0,1.); expl(bl_+[0,1.8,-2.6],10.,f0,1.9,em=95,light=520000); expl(bl_+[.6,3.0,-1.6],7.,f0+1,1.7,em=80,rz=140); expl((2.,-31.2,.2),7.2,f0+11,1.8,em=75,rz=60,light=160000)
     dk=[simple('d1',(.30,.27,.24)),simple('d2',(.20,.12,.09)),simple('d3',(.40,.37,.33))]; hot=[emat('h1',(1,.36,.07),55),emat('h2',(1,.55,.18),120)]
     jet=lambda lo,hi,up:(lambda r:(lambda d:d/np.linalg.norm(d)*r.uniform(lo,hi))(np.array([r.normal(0,.62),abs(r.normal(.95,.4)),r.normal(up,.42)])))
     o0=lambda r:bl_+np.array([r.normal(0,.8),1.2,r.normal(0,.6)])
