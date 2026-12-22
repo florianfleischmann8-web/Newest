@@ -9,12 +9,17 @@ muzzle
 plume
 puff
 tex
-00:06.000  cycles           | WARNING CUEW initialization failed: Error opening the library
-setup 6 s objs 5549
-s9 16 37.5 s
-s9 34 36.3 s
-s9 52 35.3 s
-00:07.912  cycles           | WARNING CUEW initialization failed: Error opening the library
-setup 8 s objs 5743
-s12 20 36.3 s
-s12 70 40.9 s
+00:04.334  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 4 s objs 5549
+s9 16 28.1 s
+s9 34 26.7 s
+s9 52 26.6 s
+00:05.283  cycles           | WARNING CUEW initialization failed: Error opening the library
+setup 5 s objs 5743
+s12 20 58.1 s
+s12 70 59.1 s
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
+['ViewLayer.Combined|ViewLayer.Combined.A', 'ViewLayer.Combined|ViewLayer.Combined.B', 'ViewLayer.Combined|ViewLayer.Combined.G', 'ViewLayer.Combined|ViewLayer.Combined.R', 'ViewLayer.Mist|ViewLayer.Mist.Z', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.A', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.B', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.G', 'ViewLayer.Noisy Image|ViewLayer.Noisy Image.R']
