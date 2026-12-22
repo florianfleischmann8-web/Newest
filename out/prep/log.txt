@@ -1,0 +1,55 @@
+80 ['kloppenheim_02_puresky.hdr', 'kloofendal_48d_partly_cloudy_puresky.hdr', 'kloppenheim_06_puresky.hdr', 'aristea_wreck_puresky.hdr', 'belfast_sunset_puresky.hdr', 'industrial_sunset_puresky.hdr']
+car1 33 259980 size [4.4  0.97 0.81]
+car3 32 259975 size [4.4  2.24 1.29]
+car7 32 259979 size [4.4  2.1  1.98]
+heap1 4 159998 size [1.99 2.6  0.63]
+heap2 6 159994 size [2.94 4.2  0.83]
+heap3 3 118608 size [3.97 5.   1.47]
+heap4 6 199995 size [4.85 5.   0.97]
+t72wreck 19 400121 size [9.5  5.14 2.8 ]
+jersey 3 1714 size [0.77 2.   1.09]
+abrams1 2 40167 size [9.77 3.65 4.43]
+barriers 88 13221 size [9.   3.15 2.4 ]
+hind 107 35315 size [16.83 19.3   5.67]
+swat extra [('Object_142', None, 'lambert1.003'), ('Object_143', None, 'material'), ('Object_144', None, 'material_11'), ('Object_145', None, 'material_12'), ('Object_146', None, 'material_13'), ('Object_148', None, 'patch'), ('Object_150', None, 'patch')]
+swat armworld [[0.009999999776482582, 0.0, 0.0, 0.0], [0.0, -3.0294631248040105e-09, -0.010000001639127731, 0.0], [0.0, 0.010000001639127731, -3.0294631248040105e-09, 0.0], [0.0, 0.0, 0.0, 1.0]]
+fsb extra [('Object_126', None, 'pouch.002'), ('Object_128', None, 'pouch.002'), ('Object_130', None, 'pouch.002'), ('Object_132', None, 'pouch.002'), ('Object_134', None, 'Krinkov'), ('Object_135', None, 'Null.001'), ('Object_137', None, 'Magazine'), ('Object_139', None, 'Krinkov'), ('Object_141', None, 'Magazine'), ('Object_143', None, 'Magazine'), ('Object_145', None, 'Magazine'), ('Object_147', None, 'Magazine'), ('Object_149', None, 'fsb_patch'), ('Object_151', None, 'fsb_patch')]
+fsb armworld [[0.009606748819351196, 0.0, 0.0, 0.0], [0.0, -2.9103293108789785e-09, -0.009606749750673771, 0.0], [0.0, 0.009606749750673771, -2.9103293108789785e-09, 0.0], [0.0, 0.0, 0.0, 1.0]]
+m4 ['m4_body', 'm4_boltcatch', 'm4_bolt', 'm4_bulletcaseing', 'm4_bullet', 'm4_charginghandle', 'm4_ejectionportcover', 'm4_fireselector', 'm4_frontironsight-up', 'm4_handgaurd1', 'm4_handgaurd2', 'm4_magazinefollower', 'm4_magazinerelease', 'm4_magazine', 'm4_railcover', 'm4_rearironsight-up', 'm4_stock', 'm4_trigger']
+m40 L 2.0059628 (array([-0.0572423, -1.       , -0.198094 ], dtype=float32), array([0.0572423, 1.       , 0.198094 ], dtype=float32))
+m67 (array([-0.826612, -2.512227, -0.831934], dtype=float32), array([ 0.826613, -0.013754,  0.941844], dtype=float32))
+case_Object_10 [ -19.  -36. -228.] [  44.   19. -218.] Gold.1_2
+case_Object_11 [ -41.  -41. -220.] [  41.   41. -190.] Gold.1_3
+case_Object_12 [ -44.  -44. -225.] [ 44.  44. 225.] Gold.1_4
+proj_Object_13 [-32. -32. 231.] [ 32.  32. 357.] Gold_1
+proj_Object_14 [-32. -32. 142.] [ 32.  32. 226.] Gold_1
+proj_Object_15 [-29. -29. 205.] [ 29.  29. 247.] Gold_1
+proj_Object_19 [-29. -29. 163.] [ 29.  29. 340.] Metal_1
+proj_Object_20 [-25. -25. 144.] [ 25.  25. 152.] Metal_1
+case_Object_21 [ -19.  -19. -228.] [  19.   19. -218.] Plastic
+case_Object_6 [ -44.  -44. -192.] [  44.   43. -187.] Gold.1
+case_Object_7 [ -35.  -35. -223.] [  35.   35. -189.] Gold.1_1
+case_Object_8 [ -12.  -28. -223.] [  35.   12. -189.] Gold.1_1
+case_Object_9 [ -44.  -44. -228.] [  44.   44. -218.] Gold.1_2
+Info: Saved as "lib.blend"
+saved 356 MB
+total 348376
+drwxr-xr-x  4 runner runner      4096 Dec 22 16:24 .
+drwxr-x--- 13 runner runner      4096 Dec 22 16:22 ..
+drwxr-xr-x  2 runner runner      4096 Dec 22 16:23 hdri
+-rw-r--r--  1 runner runner 356719569 Dec 22 16:24 lib.blend
+drwxr-xr-x  2 runner runner      4096 Dec 22 16:23 tex
+641M	.
+car1 [-2.2, -0.486, -0.025] [2.2, 0.489, 0.795]
+car3 [-2.206, -1.12, -0.035] [2.2, 1.118, 1.263]
+car7 [-2.201, -1.052, -0.037] [2.2, 1.051, 1.94]
+heap4 [-2.426, -2.505, -0.038] [2.426, 2.503, 0.937]
+t72wreck [-4.75, -2.568, -0.081] [4.75, 2.568, 2.721]
+abrams1 [-4.885, -1.823, -0.0] [4.885, 1.823, 4.43]
+hind [-8.417, -9.65, -0.124] [8.417, 9.65, 5.541]
+m40 [-0.086, -0.609, -0.098] [0.074, 0.511, 0.077]
+m67 [-0.032, -0.032, -0.032] [0.032, 0.036, 0.064]
+bullet [-0.004, -0.004, -0.0] [0.004, 0.004, 0.057]
+m4r [-0.035, -0.44, -0.177] [0.099, 0.325, 0.085]
+m4l [-0.035, -0.44, -0.177] [0.099, 0.325, 0.085]
+swat [-0.403, -0.346, 0.001] [0.302, 0.308, 1.843]
