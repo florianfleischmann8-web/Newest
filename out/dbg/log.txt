@@ -1,0 +1,16 @@
+house.geo v 630355 f 552388
+ruins.geo v 1983111 f 1708108
+chunks 2886
+cam <Matrix 4x4 ( 0.3999, 0.4291, -0.8100, -0.6094)
+            (-0.9166, 0.1872, -0.3533,  0.0451)
+            (-0.0000, 0.8837,  0.4681,  1.2007)
+            ( 0.0000, 0.0000,  0.0000,  1.0000)> 44.0 0.7284504771232605
+engine CYCLES film False objs 5757
+world <bpy_struct, World("w") at 0x558615560148> ['BACKGROUND', 'OUTPUT_WORLD', 'TEX_ENVIRONMENT', 'TEX_COORD', 'MAPPING', 'VECT_MATH'] [('BACKGROUND', 'OUTPUT_WORLD'), ('TEX_COORD', 'MAPPING'), ('MAPPING', 'TEX_ENVIRONMENT'), ('TEX_ENVIRONMENT', 'VECT_MATH'), ('VECT_MATH', 'BACKGROUND')]
+## full {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.0, 0), 'ViewLayer.Combined.G': (0.0, 0), 'ViewLayer.Combined.R': (0.0, 0)}
+## novol {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.0, 0), 'ViewLayer.Combined.G': (0.0, 0), 'ViewLayer.Combined.R': (0.0, 0)}
+## noflash {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.0, 0), 'ViewLayer.Combined.G': (0.0, 0), 'ViewLayer.Combined.R': (0.0, 0)}
+## nodof {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.0, 0), 'ViewLayer.Combined.G': (0.0, 0), 'ViewLayer.Combined.R': (0.0, 0)}
+## nomb {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.0, 0), 'ViewLayer.Combined.G': (0.0, 0), 'ViewLayer.Combined.R': (0.0, 0)}
+## nomesh {'ViewLayer.Combined.A': (1.0, 0), 'ViewLayer.Combined.B': (0.6003170013427734, 0), 'ViewLayer.Combined.G': (0.507192075252533, 0), 'ViewLayer.Combined.R': (0.44444796442985535, 0)}
+(4096, 2048)
